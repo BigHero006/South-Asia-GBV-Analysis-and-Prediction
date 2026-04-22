@@ -1,0 +1,1501 @@
+Country,Region,Year,Crime_Category,Cases_Reported
+India,North India,2019,Rape,6688
+India,North India,2019,Physical Abuse,13828
+India,North India,2019,Sexual Harassment,5919
+India,North India,2019,Attempt to Rape,4013
+India,North India,2020,Domestic Violence,18063
+India,North India,2020,Rape,4590
+India,North India,2020,Child Sexual Abuse,5185
+India,North India,2020,Sexual Harassment,4478
+India,North India,2020,Attempt to Rape,3096
+India,North India,2020,Child Marriage,13458
+India,North India,2021,Domestic Violence,34659
+India,North India,2021,Rape,7695
+India,North India,2021,Child Sexual Abuse,5911
+India,North India,2021,Sexual Harassment,6694
+India,North India,2021,Human Trafficking,2664
+India,North India,2021,Child Marriage,15498
+India,North India,2022,Physical Abuse,19574
+India,North India,2022,Sexual Harassment,4780
+India,North India,2022,Attempt to Rape,4360
+India,North India,2022,Child Marriage,18639
+India,North India,2023,Physical Abuse,18604
+India,North India,2023,Cybercrime,11592
+India,North India,2023,Child Marriage,24608
+India,North India,2024,Domestic Violence,32980
+India,North India,2024,Physical Abuse,18696
+India,North India,2024,Child Sexual Abuse,6284
+India,North India,2024,Sexual Harassment,6893
+India,North India,2024,Cybercrime,17393
+India,North India,2025,Domestic Violence,38352
+India,North India,2025,Rape,8700
+India,North India,2025,Physical Abuse,31178
+India,North India,2025,Sexual Harassment,6113
+India,North India,2025,Human Trafficking,2688
+India,North India,2025,Child Marriage,18805
+India,South India,2019,Physical Abuse,15666
+India,South India,2019,Attempt to Rape,3491
+India,South India,2019,Human Trafficking,1910
+India,South India,2020,Attempt to Rape,2245
+India,South India,2021,Domestic Violence,21447
+India,South India,2021,Rape,6324
+India,South India,2021,Sexual Harassment,5253
+India,South India,2022,Child Sexual Abuse,5631
+India,South India,2022,Attempt to Rape,2776
+India,South India,2022,Human Trafficking,2233
+India,South India,2022,Child Marriage,16151
+India,South India,2023,Rape,6387
+India,South India,2023,Physical Abuse,18920
+India,South India,2023,Cybercrime,11471
+India,South India,2023,Attempt to Rape,3713
+India,South India,2023,Human Trafficking,2276
+India,South India,2024,Rape,6792
+India,South India,2025,Domestic Violence,33545
+India,South India,2025,Physical Abuse,13717
+India,South India,2025,Sexual Harassment,5221
+India,South India,2025,Attempt to Rape,3329
+India,East India,2019,Domestic Violence,18151
+India,East India,2019,Rape,4382
+India,East India,2019,Child Sexual Abuse,5262
+India,East India,2019,Child Marriage,10654
+India,East India,2020,Domestic Violence,22218
+India,East India,2020,Human Trafficking,1141
+India,East India,2020,Child Marriage,10744
+India,East India,2021,Physical Abuse,13195
+India,East India,2022,Physical Abuse,14804
+India,East India,2022,Child Sexual Abuse,5020
+India,East India,2022,Sexual Harassment,4766
+India,East India,2022,Attempt to Rape,2542
+India,East India,2022,Child Marriage,12585
+India,East India,2023,Rape,6197
+India,East India,2023,Sexual Harassment,4191
+India,East India,2023,Child Marriage,11415
+India,East India,2024,Domestic Violence,20111
+India,East India,2024,Physical Abuse,12447
+India,East India,2024,Cybercrime,12953
+India,East India,2024,Human Trafficking,2095
+India,East India,2025,Child Sexual Abuse,5789
+India,East India,2025,Sexual Harassment,4429
+India,East India,2025,Cybercrime,15091
+India,West India,2019,Rape,4831
+India,West India,2019,Physical Abuse,10753
+India,West India,2019,Child Sexual Abuse,4092
+India,West India,2020,Child Marriage,9497
+India,West India,2021,Rape,4272
+India,West India,2021,Physical Abuse,11215
+India,West India,2021,Sexual Harassment,3004
+India,West India,2021,Attempt to Rape,2664
+India,West India,2021,Human Trafficking,1534
+India,West India,2021,Child Marriage,12362
+India,West India,2022,Domestic Violence,22867
+India,West India,2022,Child Sexual Abuse,4487
+India,West India,2022,Cybercrime,7751
+India,West India,2022,Human Trafficking,1705
+India,West India,2023,Physical Abuse,12151
+India,West India,2023,Sexual Harassment,4009
+India,West India,2023,Cybercrime,6594
+India,West India,2023,Child Marriage,10376
+India,West India,2024,Cybercrime,8751
+India,West India,2024,Human Trafficking,1599
+India,West India,2025,Rape,5899
+India,West India,2025,Child Sexual Abuse,4072
+India,West India,2025,Attempt to Rape,2744
+India,West India,2025,Human Trafficking,2539
+India,Central India,2019,Domestic Violence,13130
+India,Central India,2019,Rape,3615
+India,Central India,2019,Attempt to Rape,1432
+India,Central India,2019,Child Marriage,8249
+India,Central India,2020,Rape,2445
+India,Central India,2020,Physical Abuse,7189
+India,Central India,2020,Child Sexual Abuse,2947
+India,Central India,2020,Sexual Harassment,1736
+India,Central India,2021,Human Trafficking,1324
+India,Central India,2021,Child Marriage,9440
+India,Central India,2022,Cybercrime,4531
+India,Central India,2022,Child Marriage,7248
+India,Central India,2023,Physical Abuse,9742
+India,Central India,2023,Attempt to Rape,1776
+India,Central India,2023,Child Marriage,10296
+India,Central India,2024,Cybercrime,8175
+India,Central India,2024,Human Trafficking,1873
+India,Central India,2025,Physical Abuse,10155
+India,Central India,2025,Child Sexual Abuse,2923
+India,Central India,2025,Attempt to Rape,2225
+India,Northeast India,2019,Child Sexual Abuse,2614
+India,Northeast India,2019,Cybercrime,2691
+India,Northeast India,2019,Attempt to Rape,1790
+India,Northeast India,2020,Domestic Violence,12439
+India,Northeast India,2020,Physical Abuse,9040
+India,Northeast India,2020,Child Sexual Abuse,1859
+India,Northeast India,2020,Sexual Harassment,1920
+India,Northeast India,2020,Human Trafficking,817
+India,Northeast India,2020,Child Marriage,6649
+India,Northeast India,2021,Rape,2373
+India,Northeast India,2021,Physical Abuse,8978
+India,Northeast India,2021,Attempt to Rape,1563
+India,Northeast India,2021,Human Trafficking,854
+India,Northeast India,2021,Child Marriage,6849
+India,Northeast India,2022,Child Marriage,9045
+India,Northeast India,2023,Domestic Violence,17070
+India,Northeast India,2023,Rape,4754
+India,Northeast India,2023,Cybercrime,10063
+India,Northeast India,2023,Human Trafficking,1309
+India,Northeast India,2024,Domestic Violence,12899
+India,Northeast India,2024,Rape,2374
+India,Northeast India,2024,Physical Abuse,9632
+India,Northeast India,2024,Attempt to Rape,1611
+India,Northeast India,2024,Human Trafficking,1184
+India,Northeast India,2025,Physical Abuse,8633
+India,Northeast India,2025,Child Sexual Abuse,3115
+India,Northeast India,2025,Sexual Harassment,3621
+India,Northeast India,2025,Child Marriage,10180
+India,Union Territories,2019,Attempt to Rape,1122
+India,Union Territories,2019,Human Trafficking,655
+India,Union Territories,2020,Domestic Violence,6471
+India,Union Territories,2020,Physical Abuse,4773
+India,Union Territories,2020,Sexual Harassment,1600
+India,Union Territories,2020,Cybercrime,2350
+India,Union Territories,2020,Human Trafficking,741
+India,Union Territories,2021,Rape,2721
+India,Union Territories,2021,Sexual Harassment,1702
+India,Union Territories,2021,Attempt to Rape,986
+India,Union Territories,2021,Child Marriage,5183
+India,Union Territories,2022,Physical Abuse,5480
+India,Union Territories,2022,Child Sexual Abuse,3037
+India,Union Territories,2022,Sexual Harassment,1670
+India,Union Territories,2022,Human Trafficking,1009
+India,Union Territories,2023,Domestic Violence,9358
+India,Union Territories,2023,Physical Abuse,7754
+India,Union Territories,2024,Rape,2801
+India,Union Territories,2024,Physical Abuse,6693
+India,Union Territories,2024,Child Sexual Abuse,2265
+India,Union Territories,2024,Sexual Harassment,1897
+India,Union Territories,2025,Physical Abuse,7833
+India,Union Territories,2025,Human Trafficking,926
+India,Union Territories,2025,Child Marriage,5952
+Pakistan,Punjab,2019,Domestic Violence,803
+Pakistan,Punjab,2019,Child Sexual Abuse,275
+Pakistan,Punjab,2019,Human Trafficking,276
+Pakistan,Punjab,2020,Child Sexual Abuse,251
+Pakistan,Punjab,2021,Sexual Harassment,160
+Pakistan,Punjab,2021,Cybercrime,78
+Pakistan,Punjab,2021,Human Trafficking,290
+Pakistan,Punjab,2021,Child Marriage,204
+Pakistan,Punjab,2022,Domestic Violence,1178
+Pakistan,Punjab,2022,Rape,819
+Pakistan,Punjab,2022,Physical Abuse,644
+Pakistan,Punjab,2022,Cybercrime,146
+Pakistan,Punjab,2022,Human Trafficking,269
+Pakistan,Punjab,2023,Domestic Violence,1181
+Pakistan,Punjab,2023,Physical Abuse,541
+Pakistan,Punjab,2023,Child Sexual Abuse,524
+Pakistan,Punjab,2023,Cybercrime,217
+Pakistan,Punjab,2023,Attempt to Rape,146
+Pakistan,Punjab,2024,Domestic Violence,1591
+Pakistan,Punjab,2024,Physical Abuse,1044
+Pakistan,Punjab,2024,Sexual Harassment,205
+Pakistan,Punjab,2024,Attempt to Rape,149
+Pakistan,Punjab,2025,Rape,1159
+Pakistan,Punjab,2025,Child Sexual Abuse,481
+Pakistan,Punjab,2025,Cybercrime,294
+Pakistan,Punjab,2025,Human Trafficking,390
+Pakistan,Punjab,2025,Child Marriage,365
+Pakistan,Sindh,2019,Cybercrime,36
+Pakistan,Sindh,2019,Attempt to Rape,66
+Pakistan,Sindh,2019,Human Trafficking,147
+Pakistan,Sindh,2020,Child Marriage,71
+Pakistan,Sindh,2021,Physical Abuse,328
+Pakistan,Sindh,2021,Child Sexual Abuse,160
+Pakistan,Sindh,2021,Sexual Harassment,83
+Pakistan,Sindh,2021,Human Trafficking,123
+Pakistan,Sindh,2021,Child Marriage,117
+Pakistan,Sindh,2022,Domestic Violence,944
+Pakistan,Sindh,2022,Rape,334
+Pakistan,Sindh,2022,Cybercrime,70
+Pakistan,Sindh,2022,Human Trafficking,151
+Pakistan,Sindh,2023,Rape,464
+Pakistan,Sindh,2023,Sexual Harassment,163
+Pakistan,Sindh,2023,Attempt to Rape,105
+Pakistan,Sindh,2024,Physical Abuse,644
+Pakistan,Sindh,2024,Cybercrime,134
+Pakistan,Sindh,2024,Human Trafficking,195
+Pakistan,Sindh,2024,Child Marriage,182
+Pakistan,Sindh,2025,Physical Abuse,605
+Pakistan,Sindh,2025,Child Sexual Abuse,336
+Pakistan,Sindh,2025,Attempt to Rape,104
+Pakistan,Sindh,2025,Human Trafficking,257
+Pakistan,Sindh,2025,Child Marriage,226
+Pakistan,Khyber Pakhtunkhwa,2019,Domestic Violence,669
+Pakistan,Khyber Pakhtunkhwa,2019,Sexual Harassment,87
+Pakistan,Khyber Pakhtunkhwa,2019,Cybercrime,16
+Pakistan,Khyber Pakhtunkhwa,2019,Human Trafficking,83
+Pakistan,Khyber Pakhtunkhwa,2020,Domestic Violence,298
+Pakistan,Khyber Pakhtunkhwa,2020,Rape,184
+Pakistan,Khyber Pakhtunkhwa,2020,Child Sexual Abuse,108
+Pakistan,Khyber Pakhtunkhwa,2020,Cybercrime,25
+Pakistan,Khyber Pakhtunkhwa,2020,Attempt to Rape,35
+Pakistan,Khyber Pakhtunkhwa,2020,Child Marriage,60
+Pakistan,Khyber Pakhtunkhwa,2021,Cybercrime,21
+Pakistan,Khyber Pakhtunkhwa,2021,Attempt to Rape,46
+Pakistan,Khyber Pakhtunkhwa,2021,Human Trafficking,79
+Pakistan,Khyber Pakhtunkhwa,2022,Domestic Violence,485
+Pakistan,Khyber Pakhtunkhwa,2022,Child Sexual Abuse,120
+Pakistan,Khyber Pakhtunkhwa,2022,Cybercrime,45
+Pakistan,Khyber Pakhtunkhwa,2023,Rape,239
+Pakistan,Khyber Pakhtunkhwa,2023,Human Trafficking,98
+Pakistan,Khyber Pakhtunkhwa,2024,Physical Abuse,495
+Pakistan,Khyber Pakhtunkhwa,2024,Child Sexual Abuse,150
+Pakistan,Khyber Pakhtunkhwa,2024,Sexual Harassment,86
+Pakistan,Khyber Pakhtunkhwa,2024,Cybercrime,127
+Pakistan,Khyber Pakhtunkhwa,2024,Child Marriage,213
+Pakistan,Khyber Pakhtunkhwa,2025,Physical Abuse,313
+Pakistan,Khyber Pakhtunkhwa,2025,Sexual Harassment,113
+Pakistan,Balochistan,2019,Domestic Violence,282
+Pakistan,Balochistan,2019,Physical Abuse,170
+Pakistan,Balochistan,2019,Sexual Harassment,32
+Pakistan,Balochistan,2019,Cybercrime,11
+Pakistan,Balochistan,2019,Human Trafficking,62
+Pakistan,Balochistan,2020,Sexual Harassment,38
+Pakistan,Balochistan,2020,Attempt to Rape,23
+Pakistan,Balochistan,2020,Human Trafficking,48
+Pakistan,Balochistan,2021,Domestic Violence,229
+Pakistan,Balochistan,2021,Rape,148
+Pakistan,Balochistan,2021,Cybercrime,18
+Pakistan,Balochistan,2021,Human Trafficking,63
+Pakistan,Balochistan,2021,Child Marriage,46
+Pakistan,Balochistan,2022,Physical Abuse,171
+Pakistan,Balochistan,2022,Attempt to Rape,41
+Pakistan,Balochistan,2022,Human Trafficking,70
+Pakistan,Balochistan,2023,Rape,218
+Pakistan,Balochistan,2023,Attempt to Rape,40
+Pakistan,Balochistan,2024,Domestic Violence,448
+Pakistan,Balochistan,2024,Rape,208
+Pakistan,Balochistan,2024,Physical Abuse,223
+Pakistan,Balochistan,2024,Sexual Harassment,64
+Pakistan,Balochistan,2024,Cybercrime,83
+Pakistan,Balochistan,2025,Physical Abuse,320
+Pakistan,Balochistan,2025,Attempt to Rape,56
+Pakistan,Azad Jammu & Kashmir,2019,Physical Abuse,60
+Pakistan,Azad Jammu & Kashmir,2019,Cybercrime,5
+Pakistan,Azad Jammu & Kashmir,2019,Attempt to Rape,18
+Pakistan,Azad Jammu & Kashmir,2020,Domestic Violence,140
+Pakistan,Azad Jammu & Kashmir,2020,Rape,77
+Pakistan,Azad Jammu & Kashmir,2020,Child Sexual Abuse,25
+Pakistan,Azad Jammu & Kashmir,2020,Attempt to Rape,16
+Pakistan,Azad Jammu & Kashmir,2020,Human Trafficking,29
+Pakistan,Azad Jammu & Kashmir,2021,Physical Abuse,62
+Pakistan,Azad Jammu & Kashmir,2021,Child Sexual Abuse,39
+Pakistan,Azad Jammu & Kashmir,2021,Cybercrime,11
+Pakistan,Azad Jammu & Kashmir,2021,Attempt to Rape,16
+Pakistan,Azad Jammu & Kashmir,2022,Rape,92
+Pakistan,Azad Jammu & Kashmir,2022,Child Sexual Abuse,47
+Pakistan,Azad Jammu & Kashmir,2022,Sexual Harassment,25
+Pakistan,Azad Jammu & Kashmir,2022,Cybercrime,16
+Pakistan,Azad Jammu & Kashmir,2022,Attempt to Rape,24
+Pakistan,Azad Jammu & Kashmir,2023,Rape,71
+Pakistan,Azad Jammu & Kashmir,2023,Child Sexual Abuse,54
+Pakistan,Azad Jammu & Kashmir,2023,Human Trafficking,45
+Pakistan,Azad Jammu & Kashmir,2024,Child Sexual Abuse,68
+Pakistan,Azad Jammu & Kashmir,2024,Cybercrime,29
+Pakistan,Azad Jammu & Kashmir,2024,Human Trafficking,37
+Pakistan,Azad Jammu & Kashmir,2024,Child Marriage,46
+Pakistan,Azad Jammu & Kashmir,2025,Rape,204
+Pakistan,Gilgit-Baltistan,2019,Rape,42
+Pakistan,Gilgit-Baltistan,2019,Human Trafficking,25
+Pakistan,Gilgit-Baltistan,2020,Domestic Violence,91
+Pakistan,Gilgit-Baltistan,2020,Physical Abuse,45
+Pakistan,Gilgit-Baltistan,2020,Child Sexual Abuse,21
+Pakistan,Gilgit-Baltistan,2020,Child Marriage,16
+Pakistan,Gilgit-Baltistan,2021,Domestic Violence,148
+Pakistan,Gilgit-Baltistan,2021,Rape,69
+Pakistan,Gilgit-Baltistan,2021,Physical Abuse,75
+Pakistan,Gilgit-Baltistan,2021,Human Trafficking,29
+Pakistan,Gilgit-Baltistan,2021,Child Marriage,22
+Pakistan,Gilgit-Baltistan,2022,Physical Abuse,86
+Pakistan,Gilgit-Baltistan,2023,Domestic Violence,167
+Pakistan,Gilgit-Baltistan,2023,Cybercrime,19
+Pakistan,Gilgit-Baltistan,2023,Human Trafficking,30
+Pakistan,Gilgit-Baltistan,2024,Domestic Violence,181
+Pakistan,Gilgit-Baltistan,2024,Child Sexual Abuse,41
+Pakistan,Gilgit-Baltistan,2024,Attempt to Rape,22
+Pakistan,Gilgit-Baltistan,2024,Child Marriage,25
+Pakistan,Gilgit-Baltistan,2025,Physical Abuse,111
+Pakistan,Gilgit-Baltistan,2025,Child Sexual Abuse,52
+Pakistan,Gilgit-Baltistan,2025,Sexual Harassment,37
+Pakistan,Gilgit-Baltistan,2025,Cybercrime,35
+Pakistan,Gilgit-Baltistan,2025,Child Marriage,50
+Pakistan,Islamabad Capital Territory,2019,Domestic Violence,75
+Pakistan,Islamabad Capital Territory,2019,Rape,26
+Pakistan,Islamabad Capital Territory,2019,Child Sexual Abuse,17
+Pakistan,Islamabad Capital Territory,2019,Cybercrime,2
+Pakistan,Islamabad Capital Territory,2019,Human Trafficking,12
+Pakistan,Islamabad Capital Territory,2020,Physical Abuse,37
+Pakistan,Islamabad Capital Territory,2020,Sexual Harassment,10
+Pakistan,Islamabad Capital Territory,2021,Domestic Violence,64
+Pakistan,Islamabad Capital Territory,2021,Physical Abuse,28
+Pakistan,Islamabad Capital Territory,2021,Attempt to Rape,7
+Pakistan,Islamabad Capital Territory,2021,Child Marriage,10
+Pakistan,Islamabad Capital Territory,2022,Rape,39
+Pakistan,Islamabad Capital Territory,2022,Physical Abuse,41
+Pakistan,Islamabad Capital Territory,2022,Child Sexual Abuse,27
+Pakistan,Islamabad Capital Territory,2022,Cybercrime,8
+Pakistan,Islamabad Capital Territory,2022,Attempt to Rape,5
+Pakistan,Islamabad Capital Territory,2022,Human Trafficking,18
+Pakistan,Islamabad Capital Territory,2023,Physical Abuse,46
+Pakistan,Islamabad Capital Territory,2023,Child Sexual Abuse,27
+Pakistan,Islamabad Capital Territory,2023,Cybercrime,14
+Pakistan,Islamabad Capital Territory,2023,Human Trafficking,13
+Pakistan,Islamabad Capital Territory,2024,Domestic Violence,100
+Pakistan,Islamabad Capital Territory,2024,Attempt to Rape,12
+Pakistan,Islamabad Capital Territory,2025,Rape,51
+Pakistan,Islamabad Capital Territory,2025,Sexual Harassment,24
+Pakistan,Islamabad Capital Territory,2025,Attempt to Rape,14
+Pakistan,Islamabad Capital Territory,2025,Human Trafficking,30
+Pakistan,Islamabad Capital Territory,2025,Child Marriage,20
+Bangladesh,Dhaka Division,2019,Domestic Violence,1647
+Bangladesh,Dhaka Division,2019,Cybercrime,26
+Bangladesh,Dhaka Division,2020,Cybercrime,23
+Bangladesh,Dhaka Division,2020,Attempt to Rape,78
+Bangladesh,Dhaka Division,2020,Human Trafficking,197
+Bangladesh,Dhaka Division,2020,Child Marriage,290
+Bangladesh,Dhaka Division,2021,Child Sexual Abuse,338
+Bangladesh,Dhaka Division,2021,Sexual Harassment,169
+Bangladesh,Dhaka Division,2021,Attempt to Rape,106
+Bangladesh,Dhaka Division,2022,Domestic Violence,2152
+Bangladesh,Dhaka Division,2022,Rape,1300
+Bangladesh,Dhaka Division,2022,Child Sexual Abuse,384
+Bangladesh,Dhaka Division,2022,Sexual Harassment,256
+Bangladesh,Dhaka Division,2022,Cybercrime,48
+Bangladesh,Dhaka Division,2022,Human Trafficking,242
+Bangladesh,Dhaka Division,2023,Physical Abuse,850
+Bangladesh,Dhaka Division,2023,Sexual Harassment,256
+Bangladesh,Dhaka Division,2023,Child Marriage,568
+Bangladesh,Dhaka Division,2024,Child Sexual Abuse,610
+Bangladesh,Dhaka Division,2024,Sexual Harassment,280
+Bangladesh,Dhaka Division,2025,Physical Abuse,1126
+Bangladesh,Dhaka Division,2025,Human Trafficking,411
+Bangladesh,Dhaka Division,2025,Child Marriage,1018
+Bangladesh,Chittagong Division,2019,Physical Abuse,367
+Bangladesh,Chittagong Division,2019,Child Sexual Abuse,143
+Bangladesh,Chittagong Division,2019,Sexual Harassment,137
+Bangladesh,Chittagong Division,2019,Cybercrime,13
+Bangladesh,Chittagong Division,2019,Attempt to Rape,59
+Bangladesh,Chittagong Division,2020,Rape,882
+Bangladesh,Chittagong Division,2020,Physical Abuse,242
+Bangladesh,Chittagong Division,2020,Child Marriage,178
+Bangladesh,Chittagong Division,2021,Domestic Violence,787
+Bangladesh,Chittagong Division,2021,Rape,796
+Bangladesh,Chittagong Division,2021,Child Sexual Abuse,248
+Bangladesh,Chittagong Division,2021,Sexual Harassment,126
+Bangladesh,Chittagong Division,2021,Attempt to Rape,68
+Bangladesh,Chittagong Division,2022,Sexual Harassment,100
+Bangladesh,Chittagong Division,2022,Human Trafficking,122
+Bangladesh,Chittagong Division,2022,Child Marriage,337
+Bangladesh,Chittagong Division,2023,Physical Abuse,497
+Bangladesh,Chittagong Division,2023,Child Sexual Abuse,316
+Bangladesh,Chittagong Division,2023,Cybercrime,57
+Bangladesh,Chittagong Division,2024,Domestic Violence,1486
+Bangladesh,Chittagong Division,2024,Attempt to Rape,103
+Bangladesh,Chittagong Division,2025,Domestic Violence,1639
+Bangladesh,Chittagong Division,2025,Child Sexual Abuse,378
+Bangladesh,Chittagong Division,2025,Sexual Harassment,151
+Bangladesh,Rajshahi Division,2019,Sexual Harassment,71
+Bangladesh,Rajshahi Division,2019,Cybercrime,10
+Bangladesh,Rajshahi Division,2020,Domestic Violence,659
+Bangladesh,Rajshahi Division,2020,Rape,463
+Bangladesh,Rajshahi Division,2020,Sexual Harassment,68
+Bangladesh,Rajshahi Division,2020,Attempt to Rape,33
+Bangladesh,Rajshahi Division,2020,Human Trafficking,87
+Bangladesh,Rajshahi Division,2021,Physical Abuse,353
+Bangladesh,Rajshahi Division,2022,Rape,518
+Bangladesh,Rajshahi Division,2022,Physical Abuse,272
+Bangladesh,Rajshahi Division,2023,Domestic Violence,729
+Bangladesh,Rajshahi Division,2023,Physical Abuse,254
+Bangladesh,Rajshahi Division,2023,Child Sexual Abuse,184
+Bangladesh,Rajshahi Division,2023,Cybercrime,41
+Bangladesh,Rajshahi Division,2023,Attempt to Rape,56
+Bangladesh,Rajshahi Division,2023,Human Trafficking,154
+Bangladesh,Rajshahi Division,2024,Domestic Violence,1260
+Bangladesh,Rajshahi Division,2024,Rape,1151
+Bangladesh,Rajshahi Division,2024,Child Sexual Abuse,223
+Bangladesh,Rajshahi Division,2024,Sexual Harassment,144
+Bangladesh,Rajshahi Division,2025,Domestic Violence,1142
+Bangladesh,Khulna Division,2019,Physical Abuse,206
+Bangladesh,Khulna Division,2019,Sexual Harassment,58
+Bangladesh,Khulna Division,2019,Cybercrime,7
+Bangladesh,Khulna Division,2019,Attempt to Rape,31
+Bangladesh,Khulna Division,2020,Child Sexual Abuse,102
+Bangladesh,Khulna Division,2020,Human Trafficking,90
+Bangladesh,Khulna Division,2021,Physical Abuse,365
+Bangladesh,Khulna Division,2021,Human Trafficking,80
+Bangladesh,Khulna Division,2021,Child Marriage,199
+Bangladesh,Khulna Division,2022,Domestic Violence,618
+Bangladesh,Khulna Division,2022,Physical Abuse,330
+Bangladesh,Khulna Division,2022,Sexual Harassment,79
+Bangladesh,Khulna Division,2022,Attempt to Rape,33
+Bangladesh,Khulna Division,2023,Domestic Violence,990
+Bangladesh,Khulna Division,2023,Attempt to Rape,46
+Bangladesh,Khulna Division,2023,Human Trafficking,118
+Bangladesh,Khulna Division,2023,Child Marriage,194
+Bangladesh,Khulna Division,2024,Domestic Violence,810
+Bangladesh,Khulna Division,2024,Rape,861
+Bangladesh,Khulna Division,2024,Physical Abuse,357
+Bangladesh,Khulna Division,2024,Cybercrime,43
+Bangladesh,Khulna Division,2024,Attempt to Rape,60
+Bangladesh,Khulna Division,2024,Human Trafficking,180
+Bangladesh,Khulna Division,2025,Rape,813
+Bangladesh,Khulna Division,2025,Child Sexual Abuse,165
+Bangladesh,Khulna Division,2025,Attempt to Rape,74
+Bangladesh,Barishal Division,2019,Domestic Violence,455
+Bangladesh,Barishal Division,2019,Rape,516
+Bangladesh,Barishal Division,2019,Human Trafficking,80
+Bangladesh,Barishal Division,2020,Physical Abuse,162
+Bangladesh,Barishal Division,2020,Child Marriage,122
+Bangladesh,Barishal Division,2021,Child Sexual Abuse,167
+Bangladesh,Barishal Division,2021,Cybercrime,18
+Bangladesh,Barishal Division,2021,Attempt to Rape,34
+Bangladesh,Barishal Division,2022,Domestic Violence,628
+Bangladesh,Barishal Division,2022,Child Sexual Abuse,162
+Bangladesh,Barishal Division,2022,Child Marriage,147
+Bangladesh,Barishal Division,2023,Physical Abuse,295
+Bangladesh,Barishal Division,2023,Child Sexual Abuse,149
+Bangladesh,Barishal Division,2023,Cybercrime,27
+Bangladesh,Barishal Division,2023,Attempt to Rape,36
+Bangladesh,Barishal Division,2023,Human Trafficking,80
+Bangladesh,Barishal Division,2024,Physical Abuse,208
+Bangladesh,Barishal Division,2024,Child Sexual Abuse,133
+Bangladesh,Barishal Division,2024,Sexual Harassment,75
+Bangladesh,Barishal Division,2024,Cybercrime,32
+Bangladesh,Barishal Division,2025,Domestic Violence,1146
+Bangladesh,Sylhet Division,2019,Rape,487
+Bangladesh,Sylhet Division,2019,Physical Abuse,155
+Bangladesh,Sylhet Division,2019,Human Trafficking,75
+Bangladesh,Sylhet Division,2020,Domestic Violence,359
+Bangladesh,Sylhet Division,2020,Rape,321
+Bangladesh,Sylhet Division,2020,Attempt to Rape,25
+Bangladesh,Sylhet Division,2021,Domestic Violence,570
+Bangladesh,Sylhet Division,2021,Child Sexual Abuse,104
+Bangladesh,Sylhet Division,2021,Sexual Harassment,67
+Bangladesh,Sylhet Division,2021,Cybercrime,9
+Bangladesh,Sylhet Division,2021,Human Trafficking,79
+Bangladesh,Sylhet Division,2021,Child Marriage,228
+Bangladesh,Sylhet Division,2022,Physical Abuse,243
+Bangladesh,Sylhet Division,2022,Attempt to Rape,46
+Bangladesh,Sylhet Division,2022,Child Marriage,164
+Bangladesh,Sylhet Division,2023,Human Trafficking,112
+Bangladesh,Sylhet Division,2024,Physical Abuse,283
+Bangladesh,Sylhet Division,2024,Child Sexual Abuse,149
+Bangladesh,Sylhet Division,2025,Rape,581
+Bangladesh,Sylhet Division,2025,Child Sexual Abuse,180
+Bangladesh,Mymensingh Division,2019,Domestic Violence,368
+Bangladesh,Mymensingh Division,2019,Human Trafficking,75
+Bangladesh,Mymensingh Division,2020,Domestic Violence,442
+Bangladesh,Mymensingh Division,2020,Rape,340
+Bangladesh,Mymensingh Division,2020,Child Sexual Abuse,75
+Bangladesh,Mymensingh Division,2020,Cybercrime,7
+Bangladesh,Mymensingh Division,2020,Human Trafficking,53
+Bangladesh,Mymensingh Division,2021,Domestic Violence,568
+Bangladesh,Mymensingh Division,2021,Physical Abuse,140
+Bangladesh,Mymensingh Division,2021,Child Sexual Abuse,98
+Bangladesh,Mymensingh Division,2021,Attempt to Rape,20
+Bangladesh,Mymensingh Division,2021,Human Trafficking,57
+Bangladesh,Mymensingh Division,2022,Domestic Violence,693
+Bangladesh,Mymensingh Division,2022,Child Sexual Abuse,139
+Bangladesh,Mymensingh Division,2022,Sexual Harassment,52
+Bangladesh,Mymensingh Division,2022,Child Marriage,116
+Bangladesh,Mymensingh Division,2023,Cybercrime,13
+Bangladesh,Mymensingh Division,2023,Attempt to Rape,34
+Bangladesh,Mymensingh Division,2024,Human Trafficking,160
+Bangladesh,Mymensingh Division,2024,Child Marriage,201
+Bangladesh,Mymensingh Division,2025,Domestic Violence,650
+Bangladesh,Mymensingh Division,2025,Rape,684
+Bangladesh,Mymensingh Division,2025,Attempt to Rape,33
+Bangladesh,Mymensingh Division,2025,Human Trafficking,106
+Bangladesh,Rangpur Division,2019,Physical Abuse,155
+Bangladesh,Rangpur Division,2019,Human Trafficking,57
+Bangladesh,Rangpur Division,2020,Cybercrime,6
+Bangladesh,Rangpur Division,2021,Domestic Violence,446
+Bangladesh,Rangpur Division,2021,Sexual Harassment,51
+Bangladesh,Rangpur Division,2021,Cybercrime,8
+Bangladesh,Rangpur Division,2021,Human Trafficking,77
+Bangladesh,Rangpur Division,2022,Rape,557
+Bangladesh,Rangpur Division,2022,Cybercrime,12
+Bangladesh,Rangpur Division,2022,Attempt to Rape,25
+Bangladesh,Rangpur Division,2023,Domestic Violence,678
+Bangladesh,Rangpur Division,2023,Physical Abuse,209
+Bangladesh,Rangpur Division,2023,Child Sexual Abuse,150
+Bangladesh,Rangpur Division,2023,Cybercrime,18
+Bangladesh,Rangpur Division,2023,Child Marriage,194
+Bangladesh,Rangpur Division,2024,Physical Abuse,241
+Bangladesh,Rangpur Division,2024,Sexual Harassment,66
+Bangladesh,Rangpur Division,2024,Cybercrime,34
+Bangladesh,Rangpur Division,2024,Attempt to Rape,33
+Bangladesh,Rangpur Division,2024,Human Trafficking,76
+Bangladesh,Rangpur Division,2024,Child Marriage,150
+Bangladesh,Rangpur Division,2025,Child Sexual Abuse,149
+Bangladesh,Rangpur Division,2025,Cybercrime,25
+Bangladesh,Rangpur Division,2025,Human Trafficking,110
+Bangladesh,Rangpur Division,2025,Child Marriage,160
+Nepal,Bagmati Province,2019,Domestic Violence,4887
+Nepal,Bagmati Province,2019,Physical Abuse,99
+Nepal,Bagmati Province,2019,Child Sexual Abuse,88
+Nepal,Bagmati Province,2019,Attempt to Rape,112
+Nepal,Bagmati Province,2020,Sexual Harassment,30
+Nepal,Bagmati Province,2020,Cybercrime,11
+Nepal,Bagmati Province,2020,Attempt to Rape,130
+Nepal,Bagmati Province,2021,Rape,638
+Nepal,Bagmati Province,2021,Child Sexual Abuse,112
+Nepal,Bagmati Province,2021,Human Trafficking,30
+Nepal,Bagmati Province,2022,Rape,579
+Nepal,Bagmati Province,2022,Human Trafficking,34
+Nepal,Bagmati Province,2022,Child Marriage,68
+Nepal,Bagmati Province,2023,Domestic Violence,5290
+Nepal,Bagmati Province,2023,Rape,804
+Nepal,Bagmati Province,2023,Human Trafficking,33
+Nepal,Bagmati Province,2024,Child Sexual Abuse,194
+Nepal,Bagmati Province,2024,Attempt to Rape,199
+Nepal,Bagmati Province,2025,Physical Abuse,205
+Nepal,Bagmati Province,2025,Sexual Harassment,50
+Nepal,Bagmati Province,2025,Human Trafficking,29
+Nepal,Madhesh Province,2019,Physical Abuse,87
+Nepal,Madhesh Province,2019,Cybercrime,6
+Nepal,Madhesh Province,2020,Rape,363
+Nepal,Madhesh Province,2020,Physical Abuse,101
+Nepal,Madhesh Province,2020,Child Sexual Abuse,64
+Nepal,Madhesh Province,2020,Human Trafficking,13
+Nepal,Madhesh Province,2020,Child Marriage,37
+Nepal,Madhesh Province,2021,Sexual Harassment,37
+Nepal,Madhesh Province,2021,Attempt to Rape,120
+Nepal,Madhesh Province,2022,Physical Abuse,115
+Nepal,Madhesh Province,2022,Child Sexual Abuse,95
+Nepal,Madhesh Province,2022,Attempt to Rape,133
+Nepal,Madhesh Province,2022,Human Trafficking,16
+Nepal,Madhesh Province,2023,Domestic Violence,3482
+Nepal,Madhesh Province,2023,Child Sexual Abuse,94
+Nepal,Madhesh Province,2023,Cybercrime,18
+Nepal,Madhesh Province,2023,Child Marriage,46
+Nepal,Madhesh Province,2024,Domestic Violence,2893
+Nepal,Madhesh Province,2024,Rape,705
+Nepal,Madhesh Province,2024,Child Sexual Abuse,120
+Nepal,Madhesh Province,2024,Cybercrime,26
+Nepal,Madhesh Province,2024,Attempt to Rape,154
+Nepal,Madhesh Province,2025,Domestic Violence,2608
+Nepal,Madhesh Province,2025,Child Sexual Abuse,83
+Nepal,Lumbini Province,2019,Domestic Violence,2221
+Nepal,Lumbini Province,2019,Sexual Harassment,19
+Nepal,Lumbini Province,2019,Cybercrime,6
+Nepal,Lumbini Province,2019,Child Marriage,43
+Nepal,Lumbini Province,2020,Sexual Harassment,17
+Nepal,Lumbini Province,2020,Attempt to Rape,68
+Nepal,Lumbini Province,2021,Rape,410
+Nepal,Lumbini Province,2021,Cybercrime,13
+Nepal,Lumbini Province,2022,Domestic Violence,2227
+Nepal,Lumbini Province,2022,Sexual Harassment,29
+Nepal,Lumbini Province,2022,Attempt to Rape,148
+Nepal,Lumbini Province,2022,Child Marriage,26
+Nepal,Lumbini Province,2023,Child Sexual Abuse,59
+Nepal,Lumbini Province,2023,Human Trafficking,17
+Nepal,Lumbini Province,2024,Attempt to Rape,108
+Nepal,Lumbini Province,2024,Human Trafficking,23
+Nepal,Lumbini Province,2024,Child Marriage,41
+Nepal,Lumbini Province,2025,Physical Abuse,92
+Nepal,Lumbini Province,2025,Sexual Harassment,37
+Nepal,Lumbini Province,2025,Child Marriage,38
+Nepal,Koshi Province,2019,Domestic Violence,2410
+Nepal,Koshi Province,2019,Physical Abuse,65
+Nepal,Koshi Province,2019,Child Sexual Abuse,43
+Nepal,Koshi Province,2019,Sexual Harassment,21
+Nepal,Koshi Province,2019,Attempt to Rape,84
+Nepal,Koshi Province,2020,Domestic Violence,1826
+Nepal,Koshi Province,2020,Sexual Harassment,12
+Nepal,Koshi Province,2020,Cybercrime,5
+Nepal,Koshi Province,2021,Rape,267
+Nepal,Koshi Province,2021,Child Sexual Abuse,58
+Nepal,Koshi Province,2021,Sexual Harassment,17
+Nepal,Koshi Province,2022,Domestic Violence,2461
+Nepal,Koshi Province,2022,Physical Abuse,75
+Nepal,Koshi Province,2022,Child Sexual Abuse,46
+Nepal,Koshi Province,2023,Physical Abuse,104
+Nepal,Koshi Province,2023,Child Sexual Abuse,63
+Nepal,Koshi Province,2023,Human Trafficking,13
+Nepal,Koshi Province,2024,Rape,485
+Nepal,Koshi Province,2024,Child Sexual Abuse,60
+Nepal,Koshi Province,2024,Sexual Harassment,26
+Nepal,Koshi Province,2024,Attempt to Rape,102
+Nepal,Koshi Province,2024,Human Trafficking,14
+Nepal,Koshi Province,2025,Rape,435
+Nepal,Koshi Province,2025,Physical Abuse,94
+Nepal,Koshi Province,2025,Sexual Harassment,25
+Nepal,Koshi Province,2025,Child Marriage,44
+Nepal,Gandaki Province,2019,Child Sexual Abuse,33
+Nepal,Gandaki Province,2019,Sexual Harassment,10
+Nepal,Gandaki Province,2019,Cybercrime,5
+Nepal,Gandaki Province,2019,Attempt to Rape,95
+Nepal,Gandaki Province,2020,Human Trafficking,8
+Nepal,Gandaki Province,2020,Child Marriage,12
+Nepal,Gandaki Province,2021,Child Sexual Abuse,43
+Nepal,Gandaki Province,2021,Cybercrime,6
+Nepal,Gandaki Province,2021,Attempt to Rape,66
+Nepal,Gandaki Province,2021,Human Trafficking,9
+Nepal,Gandaki Province,2022,Domestic Violence,2054
+Nepal,Gandaki Province,2022,Sexual Harassment,20
+Nepal,Gandaki Province,2022,Cybercrime,7
+Nepal,Gandaki Province,2022,Human Trafficking,13
+Nepal,Gandaki Province,2023,Sexual Harassment,28
+Nepal,Gandaki Province,2023,Attempt to Rape,76
+Nepal,Gandaki Province,2024,Physical Abuse,74
+Nepal,Gandaki Province,2024,Cybercrime,14
+Nepal,Gandaki Province,2024,Child Marriage,29
+Nepal,Gandaki Province,2025,Domestic Violence,1621
+Nepal,Gandaki Province,2025,Rape,336
+Nepal,Gandaki Province,2025,Child Sexual Abuse,52
+Nepal,Gandaki Province,2025,Cybercrime,27
+Nepal,Gandaki Province,2025,Attempt to Rape,82
+Nepal,Karnali Province,2019,Rape,169
+Nepal,Karnali Province,2019,Child Sexual Abuse,17
+Nepal,Karnali Province,2019,Attempt to Rape,36
+Nepal,Karnali Province,2020,Domestic Violence,793
+Nepal,Karnali Province,2020,Physical Abuse,24
+Nepal,Karnali Province,2020,Child Sexual Abuse,19
+Nepal,Karnali Province,2020,Sexual Harassment,9
+Nepal,Karnali Province,2020,Child Marriage,9
+Nepal,Karnali Province,2021,Child Sexual Abuse,18
+Nepal,Karnali Province,2021,Sexual Harassment,9
+Nepal,Karnali Province,2021,Cybercrime,3
+Nepal,Karnali Province,2022,Domestic Violence,949
+Nepal,Karnali Province,2022,Sexual Harassment,10
+Nepal,Karnali Province,2022,Cybercrime,3
+Nepal,Karnali Province,2023,Domestic Violence,790
+Nepal,Karnali Province,2023,Rape,170
+Nepal,Karnali Province,2023,Human Trafficking,6
+Nepal,Karnali Province,2024,Domestic Violence,710
+Nepal,Karnali Province,2024,Child Sexual Abuse,33
+Nepal,Karnali Province,2024,Human Trafficking,7
+Nepal,Karnali Province,2024,Child Marriage,12
+Nepal,Karnali Province,2025,Rape,140
+Nepal,Karnali Province,2025,Physical Abuse,53
+Nepal,Karnali Province,2025,Cybercrime,11
+Nepal,Sudurpashchim Province,2019,Domestic Violence,1089
+Nepal,Sudurpashchim Province,2019,Rape,112
+Nepal,Sudurpashchim Province,2019,Physical Abuse,29
+Nepal,Sudurpashchim Province,2019,Cybercrime,1
+Nepal,Sudurpashchim Province,2019,Attempt to Rape,31
+Nepal,Sudurpashchim Province,2020,Rape,102
+Nepal,Sudurpashchim Province,2020,Human Trafficking,5
+Nepal,Sudurpashchim Province,2021,Rape,108
+Nepal,Sudurpashchim Province,2021,Cybercrime,2
+Nepal,Sudurpashchim Province,2021,Attempt to Rape,28
+Nepal,Sudurpashchim Province,2021,Child Marriage,11
+Nepal,Sudurpashchim Province,2022,Domestic Violence,1101
+Nepal,Sudurpashchim Province,2022,Attempt to Rape,29
+Nepal,Sudurpashchim Province,2022,Child Marriage,9
+Nepal,Sudurpashchim Province,2023,Domestic Violence,932
+Nepal,Sudurpashchim Province,2023,Rape,124
+Nepal,Sudurpashchim Province,2023,Human Trafficking,6
+Nepal,Sudurpashchim Province,2024,Child Sexual Abuse,16
+Nepal,Sudurpashchim Province,2024,Sexual Harassment,8
+Nepal,Sudurpashchim Province,2025,Rape,128
+Nepal,Sudurpashchim Province,2025,Physical Abuse,25
+Nepal,Sudurpashchim Province,2025,Sexual Harassment,8
+Nepal,Sudurpashchim Province,2025,Cybercrime,7
+Nepal,Sudurpashchim Province,2025,Child Marriage,12
+Sri Lanka,Western Province,2019,Domestic Violence,1127
+Sri Lanka,Western Province,2019,Physical Abuse,294
+Sri Lanka,Western Province,2019,Sexual Harassment,127
+Sri Lanka,Western Province,2019,Cybercrime,65
+Sri Lanka,Western Province,2019,Attempt to Rape,66
+Sri Lanka,Western Province,2019,Human Trafficking,27
+Sri Lanka,Western Province,2019,Child Marriage,74
+Sri Lanka,Western Province,2020,Rape,359
+Sri Lanka,Western Province,2020,Physical Abuse,273
+Sri Lanka,Western Province,2020,Sexual Harassment,159
+Sri Lanka,Western Province,2020,Cybercrime,71
+Sri Lanka,Western Province,2020,Child Marriage,92
+Sri Lanka,Western Province,2021,Domestic Violence,824
+Sri Lanka,Western Province,2021,Rape,377
+Sri Lanka,Western Province,2021,Child Sexual Abuse,227
+Sri Lanka,Western Province,2022,Physical Abuse,308
+Sri Lanka,Western Province,2022,Attempt to Rape,51
+Sri Lanka,Western Province,2022,Human Trafficking,46
+Sri Lanka,Western Province,2022,Child Marriage,102
+Sri Lanka,Western Province,2023,Physical Abuse,339
+Sri Lanka,Western Province,2023,Sexual Harassment,200
+Sri Lanka,Western Province,2024,Domestic Violence,1592
+Sri Lanka,Western Province,2024,Physical Abuse,287
+Sri Lanka,Western Province,2024,Human Trafficking,35
+Sri Lanka,Western Province,2025,Domestic Violence,1165
+Sri Lanka,Western Province,2025,Rape,681
+Sri Lanka,Western Province,2025,Child Sexual Abuse,344
+Sri Lanka,Western Province,2025,Cybercrime,385
+Sri Lanka,Central Province,2019,Child Sexual Abuse,89
+Sri Lanka,Central Province,2019,Sexual Harassment,62
+Sri Lanka,Central Province,2020,Physical Abuse,154
+Sri Lanka,Central Province,2020,Child Sexual Abuse,102
+Sri Lanka,Central Province,2020,Cybercrime,39
+Sri Lanka,Central Province,2020,Human Trafficking,14
+Sri Lanka,Central Province,2021,Rape,198
+Sri Lanka,Central Province,2021,Child Sexual Abuse,121
+Sri Lanka,Central Province,2021,Sexual Harassment,95
+Sri Lanka,Central Province,2021,Cybercrime,62
+Sri Lanka,Central Province,2021,Attempt to Rape,22
+Sri Lanka,Central Province,2021,Child Marriage,31
+Sri Lanka,Central Province,2022,Rape,262
+Sri Lanka,Central Province,2022,Sexual Harassment,118
+Sri Lanka,Central Province,2022,Attempt to Rape,28
+Sri Lanka,Central Province,2023,Child Marriage,41
+Sri Lanka,Central Province,2024,Physical Abuse,220
+Sri Lanka,Central Province,2024,Cybercrime,159
+Sri Lanka,Central Province,2024,Human Trafficking,32
+Sri Lanka,Central Province,2024,Child Marriage,67
+Sri Lanka,Central Province,2025,Domestic Violence,643
+Sri Lanka,Central Province,2025,Sexual Harassment,97
+Sri Lanka,Central Province,2025,Human Trafficking,24
+Sri Lanka,Southern Province,2019,Rape,153
+Sri Lanka,Southern Province,2019,Child Marriage,33
+Sri Lanka,Southern Province,2020,Domestic Violence,569
+Sri Lanka,Southern Province,2020,Child Sexual Abuse,129
+Sri Lanka,Southern Province,2020,Child Marriage,46
+Sri Lanka,Southern Province,2021,Rape,148
+Sri Lanka,Southern Province,2021,Child Sexual Abuse,127
+Sri Lanka,Southern Province,2021,Cybercrime,55
+Sri Lanka,Southern Province,2021,Attempt to Rape,29
+Sri Lanka,Southern Province,2022,Physical Abuse,221
+Sri Lanka,Southern Province,2022,Sexual Harassment,99
+Sri Lanka,Southern Province,2023,Rape,245
+Sri Lanka,Southern Province,2023,Cybercrime,110
+Sri Lanka,Southern Province,2023,Attempt to Rape,35
+Sri Lanka,Southern Province,2024,Rape,165
+Sri Lanka,Southern Province,2024,Physical Abuse,202
+Sri Lanka,Southern Province,2024,Attempt to Rape,32
+Sri Lanka,Southern Province,2025,Rape,192
+Sri Lanka,Southern Province,2025,Physical Abuse,286
+Sri Lanka,Southern Province,2025,Sexual Harassment,144
+Sri Lanka,Eastern Province,2019,Sexual Harassment,71
+Sri Lanka,Eastern Province,2020,Sexual Harassment,54
+Sri Lanka,Eastern Province,2020,Cybercrime,33
+Sri Lanka,Eastern Province,2020,Attempt to Rape,18
+Sri Lanka,Eastern Province,2021,Domestic Violence,376
+Sri Lanka,Eastern Province,2021,Rape,113
+Sri Lanka,Eastern Province,2021,Child Sexual Abuse,92
+Sri Lanka,Eastern Province,2021,Sexual Harassment,61
+Sri Lanka,Eastern Province,2022,Domestic Violence,332
+Sri Lanka,Eastern Province,2022,Rape,158
+Sri Lanka,Eastern Province,2022,Child Sexual Abuse,98
+Sri Lanka,Eastern Province,2023,Domestic Violence,617
+Sri Lanka,Eastern Province,2023,Child Sexual Abuse,124
+Sri Lanka,Eastern Province,2023,Sexual Harassment,74
+Sri Lanka,Eastern Province,2023,Attempt to Rape,27
+Sri Lanka,Eastern Province,2023,Human Trafficking,16
+Sri Lanka,Eastern Province,2023,Child Marriage,41
+Sri Lanka,Eastern Province,2024,Domestic Violence,390
+Sri Lanka,Eastern Province,2024,Physical Abuse,154
+Sri Lanka,Eastern Province,2024,Attempt to Rape,24
+Sri Lanka,Eastern Province,2024,Human Trafficking,13
+Sri Lanka,Eastern Province,2025,Domestic Violence,551
+Sri Lanka,Eastern Province,2025,Rape,205
+Sri Lanka,Eastern Province,2025,Attempt to Rape,21
+Sri Lanka,Eastern Province,2025,Human Trafficking,17
+Sri Lanka,Northern Province,2019,Domestic Violence,382
+Sri Lanka,Northern Province,2019,Rape,147
+Sri Lanka,Northern Province,2019,Physical Abuse,128
+Sri Lanka,Northern Province,2019,Cybercrime,22
+Sri Lanka,Northern Province,2019,Attempt to Rape,16
+Sri Lanka,Northern Province,2019,Human Trafficking,9
+Sri Lanka,Northern Province,2019,Child Marriage,32
+Sri Lanka,Northern Province,2020,Rape,120
+Sri Lanka,Northern Province,2020,Sexual Harassment,62
+Sri Lanka,Northern Province,2020,Human Trafficking,12
+Sri Lanka,Northern Province,2020,Child Marriage,27
+Sri Lanka,Northern Province,2021,Child Sexual Abuse,65
+Sri Lanka,Northern Province,2021,Cybercrime,35
+Sri Lanka,Northern Province,2021,Human Trafficking,12
+Sri Lanka,Northern Province,2021,Child Marriage,31
+Sri Lanka,Northern Province,2022,Domestic Violence,359
+Sri Lanka,Northern Province,2022,Cybercrime,58
+Sri Lanka,Northern Province,2022,Human Trafficking,12
+Sri Lanka,Northern Province,2022,Child Marriage,33
+Sri Lanka,Northern Province,2023,Domestic Violence,447
+Sri Lanka,Northern Province,2023,Rape,150
+Sri Lanka,Northern Province,2023,Sexual Harassment,73
+Sri Lanka,Northern Province,2024,Rape,179
+Sri Lanka,Northern Province,2024,Physical Abuse,122
+Sri Lanka,Northern Province,2024,Child Marriage,39
+Sri Lanka,Northern Province,2025,Physical Abuse,205
+Sri Lanka,Northern Province,2025,Attempt to Rape,22
+Sri Lanka,Northern Province,2025,Human Trafficking,11
+Sri Lanka,Northern Province,2025,Child Marriage,32
+Sri Lanka,North Western Province,2019,Domestic Violence,303
+Sri Lanka,North Western Province,2019,Rape,115
+Sri Lanka,North Western Province,2019,Physical Abuse,98
+Sri Lanka,North Western Province,2019,Sexual Harassment,62
+Sri Lanka,North Western Province,2019,Cybercrime,13
+Sri Lanka,North Western Province,2019,Human Trafficking,11
+Sri Lanka,North Western Province,2020,Rape,140
+Sri Lanka,North Western Province,2020,Cybercrime,19
+Sri Lanka,North Western Province,2021,Child Sexual Abuse,72
+Sri Lanka,North Western Province,2021,Attempt to Rape,16
+Sri Lanka,North Western Province,2021,Human Trafficking,9
+Sri Lanka,North Western Province,2022,Rape,135
+Sri Lanka,North Western Province,2022,Sexual Harassment,81
+Sri Lanka,North Western Province,2022,Cybercrime,74
+Sri Lanka,North Western Province,2022,Attempt to Rape,21
+Sri Lanka,North Western Province,2023,Rape,214
+Sri Lanka,North Western Province,2023,Child Sexual Abuse,95
+Sri Lanka,North Western Province,2023,Attempt to Rape,32
+Sri Lanka,North Western Province,2023,Human Trafficking,14
+Sri Lanka,North Western Province,2024,Domestic Violence,434
+Sri Lanka,North Western Province,2024,Sexual Harassment,75
+Sri Lanka,North Western Province,2024,Human Trafficking,26
+Sri Lanka,North Western Province,2025,Child Sexual Abuse,124
+Sri Lanka,North Western Province,2025,Sexual Harassment,66
+Sri Lanka,North Western Province,2025,Cybercrime,130
+Sri Lanka,North Central Province,2019,Child Sexual Abuse,59
+Sri Lanka,North Central Province,2019,Cybercrime,17
+Sri Lanka,North Central Province,2019,Human Trafficking,11
+Sri Lanka,North Central Province,2020,Sexual Harassment,41
+Sri Lanka,North Central Province,2020,Attempt to Rape,15
+Sri Lanka,North Central Province,2020,Human Trafficking,8
+Sri Lanka,North Central Province,2021,Rape,116
+Sri Lanka,North Central Province,2022,Domestic Violence,358
+Sri Lanka,North Central Province,2022,Child Sexual Abuse,55
+Sri Lanka,North Central Province,2022,Human Trafficking,13
+Sri Lanka,North Central Province,2023,Domestic Violence,295
+Sri Lanka,North Central Province,2023,Physical Abuse,90
+Sri Lanka,North Central Province,2023,Attempt to Rape,20
+Sri Lanka,North Central Province,2023,Child Marriage,34
+Sri Lanka,North Central Province,2024,Domestic Violence,330
+Sri Lanka,North Central Province,2024,Rape,165
+Sri Lanka,North Central Province,2024,Physical Abuse,98
+Sri Lanka,North Central Province,2024,Child Sexual Abuse,82
+Sri Lanka,North Central Province,2024,Sexual Harassment,56
+Sri Lanka,North Central Province,2025,Domestic Violence,393
+Sri Lanka,North Central Province,2025,Rape,158
+Sri Lanka,North Central Province,2025,Child Sexual Abuse,78
+Sri Lanka,North Central Province,2025,Sexual Harassment,75
+Sri Lanka,Uva Province,2019,Domestic Violence,269
+Sri Lanka,Uva Province,2019,Physical Abuse,63
+Sri Lanka,Uva Province,2019,Child Sexual Abuse,44
+Sri Lanka,Uva Province,2019,Sexual Harassment,44
+Sri Lanka,Uva Province,2019,Attempt to Rape,15
+Sri Lanka,Uva Province,2019,Child Marriage,24
+Sri Lanka,Uva Province,2020,Domestic Violence,245
+Sri Lanka,Uva Province,2020,Sexual Harassment,42
+Sri Lanka,Uva Province,2020,Attempt to Rape,17
+Sri Lanka,Uva Province,2020,Human Trafficking,7
+Sri Lanka,Uva Province,2021,Domestic Violence,232
+Sri Lanka,Uva Province,2021,Rape,89
+Sri Lanka,Uva Province,2021,Human Trafficking,10
+Sri Lanka,Uva Province,2021,Child Marriage,34
+Sri Lanka,Uva Province,2022,Attempt to Rape,18
+Sri Lanka,Uva Province,2023,Cybercrime,39
+Sri Lanka,Uva Province,2024,Rape,105
+Sri Lanka,Uva Province,2024,Physical Abuse,107
+Sri Lanka,Uva Province,2024,Cybercrime,70
+Sri Lanka,Uva Province,2024,Attempt to Rape,20
+Sri Lanka,Uva Province,2024,Human Trafficking,13
+Sri Lanka,Uva Province,2025,Domestic Violence,375
+Sri Lanka,Uva Province,2025,Rape,182
+Sri Lanka,Uva Province,2025,Attempt to Rape,20
+Sri Lanka,Uva Province,2025,Human Trafficking,12
+Sri Lanka,Uva Province,2025,Child Marriage,41
+Sri Lanka,Sabaragamuwa Province,2019,Rape,71
+Sri Lanka,Sabaragamuwa Province,2019,Child Sexual Abuse,63
+Sri Lanka,Sabaragamuwa Province,2020,Domestic Violence,234
+Sri Lanka,Sabaragamuwa Province,2020,Child Sexual Abuse,53
+Sri Lanka,Sabaragamuwa Province,2020,Cybercrime,25
+Sri Lanka,Sabaragamuwa Province,2021,Rape,91
+Sri Lanka,Sabaragamuwa Province,2021,Attempt to Rape,23
+Sri Lanka,Sabaragamuwa Province,2021,Human Trafficking,9
+Sri Lanka,Sabaragamuwa Province,2022,Rape,93
+Sri Lanka,Sabaragamuwa Province,2022,Physical Abuse,104
+Sri Lanka,Sabaragamuwa Province,2022,Child Sexual Abuse,60
+Sri Lanka,Sabaragamuwa Province,2022,Sexual Harassment,45
+Sri Lanka,Sabaragamuwa Province,2022,Cybercrime,47
+Sri Lanka,Sabaragamuwa Province,2022,Attempt to Rape,20
+Sri Lanka,Sabaragamuwa Province,2022,Human Trafficking,9
+Sri Lanka,Sabaragamuwa Province,2023,Rape,149
+Sri Lanka,Sabaragamuwa Province,2023,Child Sexual Abuse,96
+Sri Lanka,Sabaragamuwa Province,2023,Sexual Harassment,71
+Sri Lanka,Sabaragamuwa Province,2023,Attempt to Rape,21
+Sri Lanka,Sabaragamuwa Province,2023,Human Trafficking,15
+Sri Lanka,Sabaragamuwa Province,2024,Rape,95
+Sri Lanka,Sabaragamuwa Province,2024,Sexual Harassment,55
+Sri Lanka,Sabaragamuwa Province,2024,Human Trafficking,10
+Sri Lanka,Sabaragamuwa Province,2025,Physical Abuse,126
+Sri Lanka,Sabaragamuwa Province,2025,Sexual Harassment,55
+Sri Lanka,Sabaragamuwa Province,2025,Attempt to Rape,21
+Sri Lanka,Sabaragamuwa Province,2025,Child Marriage,49
+Afghanistan,Kabul Region,2019,Attempt to Rape,35
+Afghanistan,Kabul Region,2020,Domestic Violence,677
+Afghanistan,Kabul Region,2020,Physical Abuse,317
+Afghanistan,Kabul Region,2020,Sexual Harassment,25
+Afghanistan,Kabul Region,2020,Cybercrime,9
+Afghanistan,Kabul Region,2020,Human Trafficking,197
+Afghanistan,Kabul Region,2021,Domestic Violence,639
+Afghanistan,Kabul Region,2021,Physical Abuse,367
+Afghanistan,Kabul Region,2021,Sexual Harassment,21
+Afghanistan,Kabul Region,2021,Attempt to Rape,30
+Afghanistan,Kabul Region,2021,Human Trafficking,122
+Afghanistan,Kabul Region,2021,Child Marriage,120
+Afghanistan,Kabul Region,2022,Rape,153
+Afghanistan,Kabul Region,2022,Sexual Harassment,17
+Afghanistan,Kabul Region,2022,Cybercrime,10
+Afghanistan,Kabul Region,2022,Human Trafficking,128
+Afghanistan,Kabul Region,2023,Rape,119
+Afghanistan,Kabul Region,2023,Child Sexual Abuse,52
+Afghanistan,Kabul Region,2023,Sexual Harassment,13
+Afghanistan,Kabul Region,2023,Attempt to Rape,15
+Afghanistan,Kabul Region,2024,Child Sexual Abuse,41
+Afghanistan,Kabul Region,2024,Child Marriage,41
+Afghanistan,Kabul Region,2025,Domestic Violence,306
+Afghanistan,Kabul Region,2025,Child Sexual Abuse,19
+Afghanistan,Kabul Region,2025,Sexual Harassment,8
+Afghanistan,Kabul Region,2025,Cybercrime,13
+Afghanistan,Kabul Region,2025,Attempt to Rape,16
+Afghanistan,Kabul Region,2025,Human Trafficking,67
+Afghanistan,Nangarhar Region,2019,Child Sexual Abuse,32
+Afghanistan,Nangarhar Region,2019,Cybercrime,4
+Afghanistan,Nangarhar Region,2020,Rape,78
+Afghanistan,Nangarhar Region,2020,Physical Abuse,198
+Afghanistan,Nangarhar Region,2020,Sexual Harassment,9
+Afghanistan,Nangarhar Region,2020,Attempt to Rape,14
+Afghanistan,Nangarhar Region,2020,Child Marriage,79
+Afghanistan,Nangarhar Region,2021,Child Sexual Abuse,27
+Afghanistan,Nangarhar Region,2021,Attempt to Rape,9
+Afghanistan,Nangarhar Region,2022,Physical Abuse,78
+Afghanistan,Nangarhar Region,2022,Human Trafficking,43
+Afghanistan,Nangarhar Region,2022,Child Marriage,28
+Afghanistan,Nangarhar Region,2023,Physical Abuse,64
+Afghanistan,Nangarhar Region,2023,Child Sexual Abuse,14
+Afghanistan,Nangarhar Region,2023,Attempt to Rape,7
+Afghanistan,Nangarhar Region,2023,Human Trafficking,37
+Afghanistan,Nangarhar Region,2023,Child Marriage,28
+Afghanistan,Nangarhar Region,2024,Domestic Violence,117
+Afghanistan,Nangarhar Region,2024,Rape,42
+Afghanistan,Nangarhar Region,2025,Rape,43
+Afghanistan,Nangarhar Region,2025,Child Sexual Abuse,12
+Afghanistan,Nangarhar Region,2025,Sexual Harassment,3
+Afghanistan,Balkh Region,2019,Sexual Harassment,11
+Afghanistan,Balkh Region,2019,Attempt to Rape,11
+Afghanistan,Balkh Region,2019,Child Marriage,43
+Afghanistan,Balkh Region,2020,Sexual Harassment,9
+Afghanistan,Balkh Region,2020,Attempt to Rape,12
+Afghanistan,Balkh Region,2020,Human Trafficking,47
+Afghanistan,Balkh Region,2021,Sexual Harassment,7
+Afghanistan,Balkh Region,2021,Attempt to Rape,10
+Afghanistan,Balkh Region,2021,Child Marriage,45
+Afghanistan,Balkh Region,2022,Child Sexual Abuse,19
+Afghanistan,Balkh Region,2022,Sexual Harassment,3
+Afghanistan,Balkh Region,2022,Cybercrime,3
+Afghanistan,Balkh Region,2023,Sexual Harassment,4
+Afghanistan,Balkh Region,2023,Cybercrime,3
+Afghanistan,Balkh Region,2023,Attempt to Rape,6
+Afghanistan,Balkh Region,2023,Human Trafficking,41
+Afghanistan,Balkh Region,2024,Domestic Violence,141
+Afghanistan,Balkh Region,2024,Child Marriage,30
+Afghanistan,Balkh Region,2025,Rape,32
+Afghanistan,Balkh Region,2025,Physical Abuse,54
+Afghanistan,Balkh Region,2025,Sexual Harassment,4
+Afghanistan,Herat Region,2019,Rape,89
+Afghanistan,Herat Region,2019,Child Sexual Abuse,34
+Afghanistan,Herat Region,2019,Cybercrime,3
+Afghanistan,Herat Region,2019,Child Marriage,60
+Afghanistan,Herat Region,2020,Sexual Harassment,8
+Afghanistan,Herat Region,2020,Human Trafficking,62
+Afghanistan,Herat Region,2021,Domestic Violence,215
+Afghanistan,Herat Region,2021,Child Sexual Abuse,25
+Afghanistan,Herat Region,2021,Sexual Harassment,8
+Afghanistan,Herat Region,2022,Domestic Violence,158
+Afghanistan,Herat Region,2022,Rape,45
+Afghanistan,Herat Region,2022,Physical Abuse,84
+Afghanistan,Herat Region,2022,Child Sexual Abuse,19
+Afghanistan,Herat Region,2022,Cybercrime,2
+Afghanistan,Herat Region,2022,Attempt to Rape,9
+Afghanistan,Herat Region,2022,Child Marriage,30
+Afghanistan,Herat Region,2023,Rape,30
+Afghanistan,Herat Region,2023,Child Sexual Abuse,12
+Afghanistan,Herat Region,2023,Attempt to Rape,5
+Afghanistan,Herat Region,2023,Human Trafficking,34
+Afghanistan,Herat Region,2023,Child Marriage,26
+Afghanistan,Herat Region,2024,Domestic Violence,104
+Afghanistan,Herat Region,2024,Rape,42
+Afghanistan,Herat Region,2024,Physical Abuse,62
+Afghanistan,Herat Region,2024,Cybercrime,4
+Afghanistan,Herat Region,2024,Attempt to Rape,6
+Afghanistan,Herat Region,2024,Human Trafficking,35
+Afghanistan,Herat Region,2024,Child Marriage,18
+Afghanistan,Herat Region,2025,Domestic Violence,99
+Afghanistan,Herat Region,2025,Rape,24
+Afghanistan,Herat Region,2025,Physical Abuse,56
+Afghanistan,Herat Region,2025,Cybercrime,4
+Afghanistan,Herat Region,2025,Attempt to Rape,6
+Afghanistan,Kandahar Region,2019,Physical Abuse,141
+Afghanistan,Kandahar Region,2019,Child Sexual Abuse,29
+Afghanistan,Kandahar Region,2019,Sexual Harassment,7
+Afghanistan,Kandahar Region,2019,Child Marriage,56
+Afghanistan,Kandahar Region,2020,Domestic Violence,179
+Afghanistan,Kandahar Region,2020,Physical Abuse,104
+Afghanistan,Kandahar Region,2020,Child Sexual Abuse,31
+Afghanistan,Kandahar Region,2021,Domestic Violence,147
+Afghanistan,Kandahar Region,2021,Rape,64
+Afghanistan,Kandahar Region,2021,Sexual Harassment,7
+Afghanistan,Kandahar Region,2021,Attempt to Rape,7
+Afghanistan,Kandahar Region,2021,Human Trafficking,56
+Afghanistan,Kandahar Region,2022,Child Sexual Abuse,17
+Afghanistan,Kandahar Region,2022,Sexual Harassment,4
+Afghanistan,Kandahar Region,2022,Cybercrime,2
+Afghanistan,Kandahar Region,2022,Attempt to Rape,5
+Afghanistan,Kandahar Region,2022,Human Trafficking,31
+Afghanistan,Kandahar Region,2022,Child Marriage,31
+Afghanistan,Kandahar Region,2023,Physical Abuse,44
+Afghanistan,Kandahar Region,2023,Human Trafficking,31
+Afghanistan,Kandahar Region,2024,Domestic Violence,75
+Afghanistan,Kandahar Region,2024,Cybercrime,3
+Afghanistan,Kandahar Region,2024,Child Marriage,22
+Afghanistan,Kandahar Region,2025,Child Sexual Abuse,18
+Afghanistan,Kunduz Region,2019,Domestic Violence,154
+Afghanistan,Kunduz Region,2019,Rape,88
+Afghanistan,Kunduz Region,2019,Human Trafficking,58
+Afghanistan,Kunduz Region,2019,Child Marriage,50
+Afghanistan,Kunduz Region,2020,Domestic Violence,183
+Afghanistan,Kunduz Region,2020,Rape,66
+Afghanistan,Kunduz Region,2020,Physical Abuse,92
+Afghanistan,Kunduz Region,2020,Sexual Harassment,9
+Afghanistan,Kunduz Region,2020,Attempt to Rape,8
+Afghanistan,Kunduz Region,2020,Human Trafficking,63
+Afghanistan,Kunduz Region,2020,Child Marriage,37
+Afghanistan,Kunduz Region,2021,Human Trafficking,42
+Afghanistan,Kunduz Region,2022,Sexual Harassment,3
+Afghanistan,Kunduz Region,2022,Child Marriage,27
+Afghanistan,Kunduz Region,2023,Domestic Violence,118
+Afghanistan,Kunduz Region,2023,Cybercrime,2
+Afghanistan,Kunduz Region,2023,Human Trafficking,25
+Afghanistan,Kunduz Region,2024,Rape,23
+Afghanistan,Kunduz Region,2024,Child Sexual Abuse,10
+Afghanistan,Kunduz Region,2024,Child Marriage,15
+Afghanistan,Kunduz Region,2025,Child Sexual Abuse,9
+Afghanistan,Bamyan Region,2019,Attempt to Rape,5
+Afghanistan,Bamyan Region,2019,Child Marriage,29
+Afghanistan,Bamyan Region,2020,Physical Abuse,78
+Afghanistan,Bamyan Region,2020,Attempt to Rape,4
+Afghanistan,Bamyan Region,2021,Child Sexual Abuse,12
+Afghanistan,Bamyan Region,2021,Attempt to Rape,4
+Afghanistan,Bamyan Region,2022,Domestic Violence,52
+Afghanistan,Bamyan Region,2022,Physical Abuse,30
+Afghanistan,Bamyan Region,2022,Sexual Harassment,2
+Afghanistan,Bamyan Region,2022,Human Trafficking,15
+Afghanistan,Bamyan Region,2023,Domestic Violence,42
+Afghanistan,Bamyan Region,2023,Human Trafficking,10
+Afghanistan,Bamyan Region,2024,Rape,11
+Afghanistan,Bamyan Region,2024,Child Sexual Abuse,6
+Afghanistan,Bamyan Region,2025,Domestic Violence,38
+Afghanistan,Bamyan Region,2025,Child Sexual Abuse,4
+Afghanistan,Bamyan Region,2025,Cybercrime,1
+Afghanistan,Bamyan Region,2025,Attempt to Rape,2
+Afghanistan,Bamyan Region,2025,Child Marriage,9
+Maldives,Male City,2019,Domestic Violence,184
+Maldives,Male City,2019,Rape,86
+Maldives,Male City,2019,Child Sexual Abuse,42
+Maldives,Male City,2019,Cybercrime,30
+Maldives,Male City,2019,Child Marriage,13
+Maldives,Male City,2020,Cybercrime,36
+Maldives,Male City,2020,Attempt to Rape,10
+Maldives,Male City,2020,Human Trafficking,2
+Maldives,Male City,2021,Domestic Violence,254
+Maldives,Male City,2021,Physical Abuse,66
+Maldives,Male City,2021,Sexual Harassment,41
+Maldives,Male City,2021,Attempt to Rape,11
+Maldives,Male City,2022,Domestic Violence,198
+Maldives,Male City,2022,Rape,73
+Maldives,Male City,2023,Rape,114
+Maldives,Male City,2023,Physical Abuse,84
+Maldives,Male City,2023,Child Sexual Abuse,55
+Maldives,Male City,2023,Sexual Harassment,57
+Maldives,Male City,2023,Attempt to Rape,9
+Maldives,Male City,2023,Human Trafficking,2
+Maldives,Male City,2024,Physical Abuse,78
+Maldives,Male City,2024,Cybercrime,113
+Maldives,Male City,2024,Human Trafficking,3
+Maldives,Male City,2025,Domestic Violence,290
+Maldives,Male City,2025,Physical Abuse,88
+Maldives,Male City,2025,Sexual Harassment,57
+Maldives,Addu City,2019,Rape,25
+Maldives,Addu City,2019,Child Sexual Abuse,11
+Maldives,Addu City,2019,Human Trafficking,1
+Maldives,Addu City,2019,Child Marriage,3
+Maldives,Addu City,2020,Domestic Violence,61
+Maldives,Addu City,2020,Physical Abuse,16
+Maldives,Addu City,2020,Child Sexual Abuse,13
+Maldives,Addu City,2020,Cybercrime,9
+Maldives,Addu City,2020,Attempt to Rape,2
+Maldives,Addu City,2021,Domestic Violence,53
+Maldives,Addu City,2021,Rape,22
+Maldives,Addu City,2021,Child Sexual Abuse,11
+Maldives,Addu City,2021,Sexual Harassment,15
+Maldives,Addu City,2021,Cybercrime,20
+Maldives,Addu City,2022,Domestic Violence,84
+Maldives,Addu City,2022,Rape,36
+Maldives,Addu City,2022,Physical Abuse,23
+Maldives,Addu City,2022,Child Sexual Abuse,13
+Maldives,Addu City,2022,Sexual Harassment,19
+Maldives,Addu City,2022,Cybercrime,22
+Maldives,Addu City,2022,Attempt to Rape,5
+Maldives,Addu City,2023,Physical Abuse,16
+Maldives,Addu City,2023,Child Sexual Abuse,10
+Maldives,Addu City,2023,Sexual Harassment,18
+Maldives,Addu City,2023,Human Trafficking,1
+Maldives,Addu City,2024,Physical Abuse,30
+Maldives,Addu City,2024,Sexual Harassment,24
+Maldives,Addu City,2024,Cybercrime,35
+Maldives,Addu City,2024,Human Trafficking,1
+Maldives,Addu City,2024,Child Marriage,6
+Maldives,Addu City,2025,Rape,36
+Maldives,Addu City,2025,Cybercrime,57
+Maldives,Addu City,2025,Human Trafficking,1
+Maldives,North Male Atoll,2019,Child Sexual Abuse,9
+Maldives,North Male Atoll,2019,Cybercrime,9
+Maldives,North Male Atoll,2019,Attempt to Rape,2
+Maldives,North Male Atoll,2019,Human Trafficking,1
+Maldives,North Male Atoll,2020,Rape,25
+Maldives,North Male Atoll,2020,Sexual Harassment,8
+Maldives,North Male Atoll,2020,Attempt to Rape,2
+Maldives,North Male Atoll,2021,Child Sexual Abuse,9
+Maldives,North Male Atoll,2021,Attempt to Rape,2
+Maldives,North Male Atoll,2022,Sexual Harassment,16
+Maldives,North Male Atoll,2022,Human Trafficking,1
+Maldives,North Male Atoll,2022,Child Marriage,3
+Maldives,North Male Atoll,2023,Domestic Violence,72
+Maldives,North Male Atoll,2023,Rape,44
+Maldives,North Male Atoll,2023,Physical Abuse,31
+Maldives,North Male Atoll,2023,Child Sexual Abuse,12
+Maldives,North Male Atoll,2023,Cybercrime,26
+Maldives,North Male Atoll,2023,Attempt to Rape,3
+Maldives,North Male Atoll,2024,Domestic Violence,64
+Maldives,North Male Atoll,2024,Rape,29
+Maldives,North Male Atoll,2024,Physical Abuse,20
+Maldives,North Male Atoll,2024,Sexual Harassment,19
+Maldives,North Male Atoll,2024,Attempt to Rape,3
+Maldives,North Male Atoll,2024,Child Marriage,4
+Maldives,North Male Atoll,2025,Rape,33
+Maldives,North Male Atoll,2025,Human Trafficking,1
+Maldives,South Male Atoll,2019,Physical Abuse,17
+Maldives,South Male Atoll,2019,Child Marriage,2
+Maldives,South Male Atoll,2020,Sexual Harassment,13
+Maldives,South Male Atoll,2020,Child Marriage,2
+Maldives,South Male Atoll,2021,Physical Abuse,19
+Maldives,South Male Atoll,2022,Domestic Violence,72
+Maldives,South Male Atoll,2022,Sexual Harassment,12
+Maldives,South Male Atoll,2022,Cybercrime,18
+Maldives,South Male Atoll,2022,Human Trafficking,1
+Maldives,South Male Atoll,2023,Rape,28
+Maldives,South Male Atoll,2023,Child Sexual Abuse,11
+Maldives,South Male Atoll,2023,Sexual Harassment,22
+Maldives,South Male Atoll,2023,Attempt to Rape,4
+Maldives,South Male Atoll,2024,Rape,26
+Maldives,South Male Atoll,2024,Child Sexual Abuse,14
+Maldives,South Male Atoll,2024,Attempt to Rape,5
+Maldives,South Male Atoll,2024,Child Marriage,6
+Maldives,South Male Atoll,2025,Sexual Harassment,15
+Maldives,South Male Atoll,2025,Attempt to Rape,3
+Maldives,Noonu Atoll,2019,Sexual Harassment,15
+Maldives,Noonu Atoll,2019,Attempt to Rape,1
+Maldives,Noonu Atoll,2019,Human Trafficking,1
+Maldives,Noonu Atoll,2020,Sexual Harassment,9
+Maldives,Noonu Atoll,2020,Attempt to Rape,2
+Maldives,Noonu Atoll,2020,Human Trafficking,1
+Maldives,Noonu Atoll,2021,Domestic Violence,52
+Maldives,Noonu Atoll,2021,Rape,17
+Maldives,Noonu Atoll,2021,Sexual Harassment,11
+Maldives,Noonu Atoll,2021,Cybercrime,10
+Maldives,Noonu Atoll,2021,Human Trafficking,1
+Maldives,Noonu Atoll,2022,Sexual Harassment,15
+Maldives,Noonu Atoll,2022,Human Trafficking,1
+Maldives,Noonu Atoll,2023,Domestic Violence,63
+Maldives,Noonu Atoll,2023,Physical Abuse,17
+Maldives,Noonu Atoll,2023,Attempt to Rape,2
+Maldives,Noonu Atoll,2023,Human Trafficking,1
+Maldives,Noonu Atoll,2024,Domestic Violence,58
+Maldives,Noonu Atoll,2024,Rape,17
+Maldives,Noonu Atoll,2024,Child Sexual Abuse,7
+Maldives,Noonu Atoll,2025,Rape,21
+Maldives,Noonu Atoll,2025,Child Sexual Abuse,15
+Maldives,Noonu Atoll,2025,Sexual Harassment,17
+Maldives,Noonu Atoll,2025,Cybercrime,45
+Maldives,Noonu Atoll,2025,Attempt to Rape,3
+Maldives,Noonu Atoll,2025,Human Trafficking,1
+Maldives,Noonu Atoll,2025,Child Marriage,3
+Maldives,Laamu Atoll,2019,Child Sexual Abuse,8
+Maldives,Laamu Atoll,2019,Attempt to Rape,2
+Maldives,Laamu Atoll,2020,Rape,13
+Maldives,Laamu Atoll,2020,Attempt to Rape,2
+Maldives,Laamu Atoll,2021,Rape,20
+Maldives,Laamu Atoll,2021,Physical Abuse,13
+Maldives,Laamu Atoll,2021,Cybercrime,9
+Maldives,Laamu Atoll,2021,Human Trafficking,1
+Maldives,Laamu Atoll,2021,Child Marriage,3
+Maldives,Laamu Atoll,2022,Child Sexual Abuse,10
+Maldives,Laamu Atoll,2022,Child Marriage,2
+Maldives,Laamu Atoll,2023,Domestic Violence,66
+Maldives,Laamu Atoll,2023,Rape,24
+Maldives,Laamu Atoll,2023,Physical Abuse,19
+Maldives,Laamu Atoll,2023,Child Sexual Abuse,13
+Maldives,Laamu Atoll,2023,Sexual Harassment,18
+Maldives,Laamu Atoll,2024,Domestic Violence,58
+Maldives,Laamu Atoll,2024,Child Sexual Abuse,14
+Maldives,Laamu Atoll,2024,Cybercrime,24
+Maldives,Laamu Atoll,2024,Attempt to Rape,3
+Maldives,Laamu Atoll,2024,Human Trafficking,1
+Maldives,Laamu Atoll,2024,Child Marriage,3
+Maldives,Laamu Atoll,2025,Rape,18
+Maldives,Laamu Atoll,2025,Child Sexual Abuse,11
+Maldives,Baa Atoll,2019,Domestic Violence,35
+Maldives,Baa Atoll,2019,Rape,18
+Maldives,Baa Atoll,2019,Child Sexual Abuse,9
+Maldives,Baa Atoll,2019,Sexual Harassment,9
+Maldives,Baa Atoll,2019,Attempt to Rape,2
+Maldives,Baa Atoll,2020,Domestic Violence,37
+Maldives,Baa Atoll,2020,Physical Abuse,10
+Maldives,Baa Atoll,2020,Child Sexual Abuse,7
+Maldives,Baa Atoll,2020,Sexual Harassment,9
+Maldives,Baa Atoll,2020,Attempt to Rape,2
+Maldives,Baa Atoll,2020,Human Trafficking,1
+Maldives,Baa Atoll,2021,Domestic Violence,62
+Maldives,Baa Atoll,2021,Physical Abuse,14
+Maldives,Baa Atoll,2021,Sexual Harassment,13
+Maldives,Baa Atoll,2021,Attempt to Rape,2
+Maldives,Baa Atoll,2022,Rape,19
+Maldives,Baa Atoll,2022,Physical Abuse,15
+Maldives,Baa Atoll,2022,Child Sexual Abuse,7
+Maldives,Baa Atoll,2022,Cybercrime,17
+Maldives,Baa Atoll,2022,Attempt to Rape,2
+Maldives,Baa Atoll,2023,Physical Abuse,18
+Maldives,Baa Atoll,2023,Sexual Harassment,18
+Maldives,Baa Atoll,2023,Attempt to Rape,3
+Maldives,Baa Atoll,2023,Child Marriage,3
+Maldives,Baa Atoll,2024,Domestic Violence,70
+Maldives,Baa Atoll,2024,Physical Abuse,15
+Maldives,Baa Atoll,2024,Child Marriage,3
+Maldives,Baa Atoll,2025,Rape,21
+Maldives,Baa Atoll,2025,Physical Abuse,25
+Maldives,Baa Atoll,2025,Sexual Harassment,16
+Maldives,Baa Atoll,2025,Attempt to Rape,3
+Maldives,Baa Atoll,2025,Child Marriage,4
+Maldives,Fuvahmulah City,2019,Rape,8
+Maldives,Fuvahmulah City,2019,Cybercrime,3
+Maldives,Fuvahmulah City,2019,Attempt to Rape,1
+Maldives,Fuvahmulah City,2020,Rape,11
+Maldives,Fuvahmulah City,2020,Attempt to Rape,1
+Maldives,Fuvahmulah City,2020,Human Trafficking,1
+Maldives,Fuvahmulah City,2020,Child Marriage,1
+Maldives,Fuvahmulah City,2021,Physical Abuse,16
+Maldives,Fuvahmulah City,2021,Attempt to Rape,2
+Maldives,Fuvahmulah City,2021,Human Trafficking,1
+Maldives,Fuvahmulah City,2021,Child Marriage,2
+Maldives,Fuvahmulah City,2022,Human Trafficking,1
+Maldives,Fuvahmulah City,2023,Physical Abuse,9
+Maldives,Fuvahmulah City,2023,Child Sexual Abuse,8
+Maldives,Fuvahmulah City,2023,Sexual Harassment,13
+Maldives,Fuvahmulah City,2023,Attempt to Rape,1
+Maldives,Fuvahmulah City,2024,Physical Abuse,12
+Maldives,Fuvahmulah City,2025,Sexual Harassment,10
+Maldives,Fuvahmulah City,2025,Cybercrime,22
+Bhutan,Thimphu Dzongkhag,2019,Domestic Violence,124
+Bhutan,Thimphu Dzongkhag,2019,Rape,21
+Bhutan,Thimphu Dzongkhag,2019,Child Sexual Abuse,25
+Bhutan,Thimphu Dzongkhag,2019,Sexual Harassment,17
+Bhutan,Thimphu Dzongkhag,2019,Cybercrime,2
+Bhutan,Thimphu Dzongkhag,2019,Human Trafficking,2
+Bhutan,Thimphu Dzongkhag,2019,Child Marriage,8
+Bhutan,Thimphu Dzongkhag,2020,Domestic Violence,135
+Bhutan,Thimphu Dzongkhag,2020,Physical Abuse,22
+Bhutan,Thimphu Dzongkhag,2020,Human Trafficking,3
+Bhutan,Thimphu Dzongkhag,2020,Child Marriage,7
+Bhutan,Thimphu Dzongkhag,2021,Domestic Violence,163
+Bhutan,Thimphu Dzongkhag,2021,Attempt to Rape,6
+Bhutan,Thimphu Dzongkhag,2021,Human Trafficking,4
+Bhutan,Thimphu Dzongkhag,2022,Cybercrime,7
+Bhutan,Thimphu Dzongkhag,2022,Human Trafficking,6
+Bhutan,Thimphu Dzongkhag,2022,Child Marriage,12
+Bhutan,Thimphu Dzongkhag,2023,Domestic Violence,188
+Bhutan,Thimphu Dzongkhag,2023,Rape,33
+Bhutan,Thimphu Dzongkhag,2024,Cybercrime,14
+Bhutan,Thimphu Dzongkhag,2024,Attempt to Rape,8
+Bhutan,Thimphu Dzongkhag,2025,Domestic Violence,189
+Bhutan,Thimphu Dzongkhag,2025,Cybercrime,14
+Bhutan,Thimphu Dzongkhag,2025,Child Marriage,13
+Bhutan,Paro Dzongkhag,2019,Sexual Harassment,9
+Bhutan,Paro Dzongkhag,2019,Cybercrime,1
+Bhutan,Paro Dzongkhag,2020,Attempt to Rape,3
+Bhutan,Paro Dzongkhag,2020,Human Trafficking,1
+Bhutan,Paro Dzongkhag,2021,Rape,19
+Bhutan,Paro Dzongkhag,2021,Physical Abuse,30
+Bhutan,Paro Dzongkhag,2021,Sexual Harassment,7
+Bhutan,Paro Dzongkhag,2021,Human Trafficking,2
+Bhutan,Paro Dzongkhag,2021,Child Marriage,7
+Bhutan,Paro Dzongkhag,2022,Domestic Violence,95
+Bhutan,Paro Dzongkhag,2022,Sexual Harassment,12
+Bhutan,Paro Dzongkhag,2022,Cybercrime,5
+Bhutan,Paro Dzongkhag,2022,Human Trafficking,3
+Bhutan,Paro Dzongkhag,2023,Cybercrime,5
+Bhutan,Paro Dzongkhag,2023,Human Trafficking,5
+Bhutan,Paro Dzongkhag,2024,Domestic Violence,105
+Bhutan,Paro Dzongkhag,2024,Sexual Harassment,11
+Bhutan,Paro Dzongkhag,2024,Attempt to Rape,6
+Bhutan,Paro Dzongkhag,2025,Domestic Violence,129
+Bhutan,Paro Dzongkhag,2025,Physical Abuse,36
+Bhutan,Paro Dzongkhag,2025,Sexual Harassment,12
+Bhutan,Paro Dzongkhag,2025,Cybercrime,12
+Bhutan,Paro Dzongkhag,2025,Attempt to Rape,6
+Bhutan,Paro Dzongkhag,2025,Child Marriage,8
+Bhutan,Punakha Dzongkhag,2019,Domestic Violence,62
+Bhutan,Punakha Dzongkhag,2019,Rape,12
+Bhutan,Punakha Dzongkhag,2019,Child Sexual Abuse,9
+Bhutan,Punakha Dzongkhag,2020,Rape,12
+Bhutan,Punakha Dzongkhag,2020,Physical Abuse,12
+Bhutan,Punakha Dzongkhag,2020,Child Sexual Abuse,9
+Bhutan,Punakha Dzongkhag,2020,Sexual Harassment,8
+Bhutan,Punakha Dzongkhag,2020,Cybercrime,1
+Bhutan,Punakha Dzongkhag,2020,Human Trafficking,1
+Bhutan,Punakha Dzongkhag,2020,Child Marriage,3
+Bhutan,Punakha Dzongkhag,2021,Child Sexual Abuse,10
+Bhutan,Punakha Dzongkhag,2021,Sexual Harassment,7
+Bhutan,Punakha Dzongkhag,2021,Attempt to Rape,2
+Bhutan,Punakha Dzongkhag,2021,Child Marriage,5
+Bhutan,Punakha Dzongkhag,2022,Domestic Violence,49
+Bhutan,Punakha Dzongkhag,2022,Rape,19
+Bhutan,Punakha Dzongkhag,2022,Child Marriage,5
+Bhutan,Punakha Dzongkhag,2023,Rape,20
+Bhutan,Punakha Dzongkhag,2023,Physical Abuse,20
+Bhutan,Punakha Dzongkhag,2023,Cybercrime,4
+Bhutan,Punakha Dzongkhag,2023,Attempt to Rape,4
+Bhutan,Punakha Dzongkhag,2023,Child Marriage,7
+Bhutan,Punakha Dzongkhag,2024,Domestic Violence,62
+Bhutan,Punakha Dzongkhag,2024,Rape,23
+Bhutan,Punakha Dzongkhag,2024,Sexual Harassment,11
+Bhutan,Punakha Dzongkhag,2024,Cybercrime,3
+Bhutan,Punakha Dzongkhag,2024,Human Trafficking,2
+Bhutan,Punakha Dzongkhag,2025,Domestic Violence,95
+Bhutan,Punakha Dzongkhag,2025,Physical Abuse,33
+Bhutan,Punakha Dzongkhag,2025,Sexual Harassment,11
+Bhutan,Punakha Dzongkhag,2025,Attempt to Rape,4
+Bhutan,Punakha Dzongkhag,2025,Human Trafficking,3
+Bhutan,Punakha Dzongkhag,2025,Child Marriage,9
+Bhutan,Wangdue Phodrang,2019,Domestic Violence,28
+Bhutan,Wangdue Phodrang,2019,Child Sexual Abuse,8
+Bhutan,Wangdue Phodrang,2019,Attempt to Rape,2
+Bhutan,Wangdue Phodrang,2019,Child Marriage,2
+Bhutan,Wangdue Phodrang,2020,Domestic Violence,43
+Bhutan,Wangdue Phodrang,2020,Rape,13
+Bhutan,Wangdue Phodrang,2020,Child Sexual Abuse,6
+Bhutan,Wangdue Phodrang,2020,Attempt to Rape,2
+Bhutan,Wangdue Phodrang,2021,Domestic Violence,47
+Bhutan,Wangdue Phodrang,2021,Rape,12
+Bhutan,Wangdue Phodrang,2021,Physical Abuse,24
+Bhutan,Wangdue Phodrang,2021,Cybercrime,1
+Bhutan,Wangdue Phodrang,2021,Child Marriage,5
+Bhutan,Wangdue Phodrang,2022,Domestic Violence,44
+Bhutan,Wangdue Phodrang,2022,Sexual Harassment,10
+Bhutan,Wangdue Phodrang,2022,Cybercrime,2
+Bhutan,Wangdue Phodrang,2022,Attempt to Rape,3
+Bhutan,Wangdue Phodrang,2022,Human Trafficking,2
+Bhutan,Wangdue Phodrang,2022,Child Marriage,4
+Bhutan,Wangdue Phodrang,2023,Child Sexual Abuse,16
+Bhutan,Wangdue Phodrang,2023,Sexual Harassment,8
+Bhutan,Wangdue Phodrang,2023,Human Trafficking,2
+Bhutan,Wangdue Phodrang,2024,Domestic Violence,69
+Bhutan,Wangdue Phodrang,2024,Attempt to Rape,3
+Bhutan,Wangdue Phodrang,2024,Child Marriage,7
+Bhutan,Wangdue Phodrang,2025,Domestic Violence,86
+Bhutan,Wangdue Phodrang,2025,Rape,23
+Bhutan,Wangdue Phodrang,2025,Physical Abuse,27
+Bhutan,Wangdue Phodrang,2025,Attempt to Rape,4
+Bhutan,Gelephu Region,2019,Physical Abuse,13
+Bhutan,Gelephu Region,2019,Human Trafficking,2
+Bhutan,Gelephu Region,2020,Domestic Violence,29
+Bhutan,Gelephu Region,2020,Physical Abuse,16
+Bhutan,Gelephu Region,2020,Sexual Harassment,6
+Bhutan,Gelephu Region,2021,Child Sexual Abuse,8
+Bhutan,Gelephu Region,2022,Domestic Violence,84
+Bhutan,Gelephu Region,2022,Cybercrime,2
+Bhutan,Gelephu Region,2022,Human Trafficking,2
+Bhutan,Gelephu Region,2022,Child Marriage,4
+Bhutan,Gelephu Region,2023,Attempt to Rape,3
+Bhutan,Gelephu Region,2023,Child Marriage,5
+Bhutan,Gelephu Region,2024,Domestic Violence,73
+Bhutan,Gelephu Region,2024,Child Sexual Abuse,16
+Bhutan,Gelephu Region,2024,Cybercrime,4
+Bhutan,Gelephu Region,2024,Human Trafficking,1
+Bhutan,Gelephu Region,2025,Rape,21
+Bhutan,Gelephu Region,2025,Sexual Harassment,11
+Bhutan,Gelephu Region,2025,Cybercrime,6
+Bhutan,Trongsa Dzongkhag,2019,Domestic Violence,45
+Bhutan,Trongsa Dzongkhag,2019,Physical Abuse,12
+Bhutan,Trongsa Dzongkhag,2019,Child Sexual Abuse,6
+Bhutan,Trongsa Dzongkhag,2020,Domestic Violence,29
+Bhutan,Trongsa Dzongkhag,2020,Child Sexual Abuse,4
+Bhutan,Trongsa Dzongkhag,2020,Sexual Harassment,4
+Bhutan,Trongsa Dzongkhag,2021,Rape,11
+Bhutan,Trongsa Dzongkhag,2021,Child Sexual Abuse,7
+Bhutan,Trongsa Dzongkhag,2022,Domestic Violence,29
+Bhutan,Trongsa Dzongkhag,2022,Rape,10
+Bhutan,Trongsa Dzongkhag,2022,Physical Abuse,20
+Bhutan,Trongsa Dzongkhag,2022,Child Sexual Abuse,8
+Bhutan,Trongsa Dzongkhag,2022,Attempt to Rape,2
+Bhutan,Trongsa Dzongkhag,2022,Child Marriage,3
+Bhutan,Trongsa Dzongkhag,2023,Attempt to Rape,3
+Bhutan,Trongsa Dzongkhag,2023,Human Trafficking,1
+Bhutan,Trongsa Dzongkhag,2024,Rape,16
+Bhutan,Trongsa Dzongkhag,2024,Physical Abuse,31
+Bhutan,Trongsa Dzongkhag,2024,Child Sexual Abuse,15
+Bhutan,Trongsa Dzongkhag,2024,Sexual Harassment,7
+Bhutan,Trongsa Dzongkhag,2024,Human Trafficking,1
+Bhutan,Trongsa Dzongkhag,2025,Physical Abuse,21
+Bhutan,Trongsa Dzongkhag,2025,Child Sexual Abuse,13
+Bhutan,Trongsa Dzongkhag,2025,Sexual Harassment,8
+Bhutan,Trongsa Dzongkhag,2025,Cybercrime,4
+Bhutan,Samdrup Jongkhar,2019,Domestic Violence,46
+Bhutan,Samdrup Jongkhar,2019,Child Sexual Abuse,6
+Bhutan,Samdrup Jongkhar,2020,Rape,11
+Bhutan,Samdrup Jongkhar,2020,Attempt to Rape,1
+Bhutan,Samdrup Jongkhar,2020,Human Trafficking,1
+Bhutan,Samdrup Jongkhar,2021,Rape,10
+Bhutan,Samdrup Jongkhar,2021,Cybercrime,1
+Bhutan,Samdrup Jongkhar,2021,Child Marriage,2
+Bhutan,Samdrup Jongkhar,2022,Domestic Violence,38
+Bhutan,Samdrup Jongkhar,2022,Rape,12
+Bhutan,Samdrup Jongkhar,2022,Cybercrime,2
+Bhutan,Samdrup Jongkhar,2022,Child Marriage,3
+Bhutan,Samdrup Jongkhar,2023,Domestic Violence,39
+Bhutan,Samdrup Jongkhar,2023,Human Trafficking,1
+Bhutan,Samdrup Jongkhar,2023,Child Marriage,3
+Bhutan,Samdrup Jongkhar,2024,Child Marriage,3
+Bhutan,Samdrup Jongkhar,2025,Domestic Violence,61
+Bhutan,Samdrup Jongkhar,2025,Physical Abuse,24
+Bhutan,Samdrup Jongkhar,2025,Human Trafficking,1
+Bhutan,Bumthang Dzongkhag,2019,Domestic Violence,17
+Bhutan,Bumthang Dzongkhag,2019,Sexual Harassment,3
+Bhutan,Bumthang Dzongkhag,2019,Cybercrime,1
+Bhutan,Bumthang Dzongkhag,2019,Attempt to Rape,2
+Bhutan,Bumthang Dzongkhag,2020,Domestic Violence,17
+Bhutan,Bumthang Dzongkhag,2020,Child Sexual Abuse,4
+Bhutan,Bumthang Dzongkhag,2020,Sexual Harassment,3
+Bhutan,Bumthang Dzongkhag,2020,Cybercrime,1
+Bhutan,Bumthang Dzongkhag,2020,Human Trafficking,1
+Bhutan,Bumthang Dzongkhag,2021,Rape,7
+Bhutan,Bumthang Dzongkhag,2021,Physical Abuse,10
+Bhutan,Bumthang Dzongkhag,2021,Cybercrime,1
+Bhutan,Bumthang Dzongkhag,2022,Rape,7
+Bhutan,Bumthang Dzongkhag,2022,Child Sexual Abuse,7
+Bhutan,Bumthang Dzongkhag,2022,Sexual Harassment,3
+Bhutan,Bumthang Dzongkhag,2022,Cybercrime,1
+Bhutan,Bumthang Dzongkhag,2022,Attempt to Rape,1
+Bhutan,Bumthang Dzongkhag,2023,Domestic Violence,33
+Bhutan,Bumthang Dzongkhag,2023,Rape,9
+Bhutan,Bumthang Dzongkhag,2023,Physical Abuse,11
+Bhutan,Bumthang Dzongkhag,2023,Child Marriage,2
+Bhutan,Bumthang Dzongkhag,2024,Rape,9
+Bhutan,Bumthang Dzongkhag,2024,Child Sexual Abuse,6
+Bhutan,Bumthang Dzongkhag,2025,Domestic Violence,47
+Bhutan,Bumthang Dzongkhag,2025,Physical Abuse,12
+Bhutan,Bumthang Dzongkhag,2025,Cybercrime,3
+Bhutan,Bumthang Dzongkhag,2025,Attempt to Rape,1

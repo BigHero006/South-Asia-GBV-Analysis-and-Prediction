@@ -1,0 +1,1501 @@
+Country,Year,Crime_Category,Victim_Demographic,Victim_Count
+India,2019,Rape,Girl-Child,2634
+India,2019,Physical Abuse,Woman,6887
+India,2019,Sexual Harassment,Woman,4208
+India,2019,Attempt to Rape,Woman,2383
+India,2020,Domestic Violence,Woman,14004
+India,2020,Rape,Woman,2396
+India,2020,Child Sexual Abuse,Girl-Child,2862
+India,2020,Sexual Harassment,Woman,3475
+India,2020,Attempt to Rape,Girl-Child,1237
+India,2020,Child Marriage,Girl-Child,11275
+India,2021,Domestic Violence,Man,2136
+India,2021,Rape,Girl-Child,3548
+India,2021,Child Sexual Abuse,Boy-Child,2225
+India,2021,Sexual Harassment,Woman,4318
+India,2021,Human Trafficking,Woman,1543
+India,2021,Child Marriage,Girl-Child,12128
+India,2022,Physical Abuse,Girl-Child,2961
+India,2022,Sexual Harassment,Woman,3259
+India,2022,Attempt to Rape,Girl-Child,1889
+India,2022,Child Marriage,Man,203
+India,2023,Physical Abuse,Boy-Child,3910
+India,2023,Cybercrime,Woman,7224
+India,2023,Child Marriage,Girl-Child,20943
+India,2024,Domestic Violence,Woman,27413
+India,2024,Physical Abuse,Woman,9295
+India,2024,Child Sexual Abuse,Girl-Child,3201
+India,2024,Sexual Harassment,Man,605
+India,2024,Cybercrime,Girl-Child,3629
+India,2025,Domestic Violence,Woman,28999
+India,2025,Rape,Girl-Child,3447
+India,2025,Physical Abuse,Man,2848
+India,2025,Sexual Harassment,Woman,4799
+India,2025,Human Trafficking,Woman,1475
+India,2025,Child Marriage,Boy-Child,709
+India,2019,Physical Abuse,Woman,8322
+India,2019,Attempt to Rape,Woman,2084
+India,2019,Human Trafficking,Girl-Child,648
+India,2020,Attempt to Rape,Girl-Child,836
+India,2021,Domestic Violence,Woman,17886
+India,2021,Rape,Man,112
+India,2021,Sexual Harassment,Woman,3852
+India,2022,Child Sexual Abuse,Boy-Child,1928
+India,2022,Attempt to Rape,Woman,1646
+India,2022,Human Trafficking,Woman,1198
+India,2022,Child Marriage,Girl-Child,12167
+India,2023,Rape,Woman,3679
+India,2023,Physical Abuse,Girl-Child,2769
+India,2023,Cybercrime,Man,561
+India,2023,Attempt to Rape,Woman,2290
+India,2023,Human Trafficking,Woman,1392
+India,2024,Rape,Girl-Child,2577
+India,2025,Domestic Violence,Woman,25530
+India,2025,Physical Abuse,Woman,7342
+India,2025,Sexual Harassment,Woman,4082
+India,2025,Attempt to Rape,Girl-Child,1428
+India,2019,Domestic Violence,Woman,14077
+India,2019,Rape,Woman,2119
+India,2019,Child Sexual Abuse,Boy-Child,1952
+India,2019,Child Marriage,Girl-Child,8886
+India,2020,Domestic Violence,Woman,16186
+India,2020,Human Trafficking,Woman,683
+India,2020,Child Marriage,Girl-Child,7698
+India,2021,Physical Abuse,Man,1430
+India,2022,Physical Abuse,Boy-Child,3044
+India,2022,Child Sexual Abuse,Girl-Child,3113
+India,2022,Sexual Harassment,Woman,3578
+India,2022,Attempt to Rape,Girl-Child,926
+India,2022,Child Marriage,Girl-Child,10710
+India,2023,Rape,Girl-Child,2566
+India,2023,Sexual Harassment,Boy-Child,168
+India,2023,Child Marriage,Girl-Child,9465
+India,2024,Domestic Violence,Woman,15651
+India,2024,Physical Abuse,Woman,6299
+India,2024,Cybercrime,Woman,8559
+India,2024,Human Trafficking,Girl-Child,714
+India,2025,Child Sexual Abuse,Boy-Child,2417
+India,2025,Sexual Harassment,Woman,3416
+India,2025,Cybercrime,Girl-Child,3034
+India,2019,Rape,Woman,2741
+India,2019,Physical Abuse,Man,1132
+India,2019,Child Sexual Abuse,Boy-Child,1735
+India,2020,Child Marriage,Girl-Child,7555
+India,2021,Rape,Woman,2528
+India,2021,Physical Abuse,Woman,5928
+India,2021,Sexual Harassment,Boy-Child,113
+India,2021,Attempt to Rape,Girl-Child,1035
+India,2021,Human Trafficking,Boy-Child,100
+India,2021,Child Marriage,Girl-Child,10135
+India,2022,Domestic Violence,Woman,19229
+India,2022,Child Sexual Abuse,Boy-Child,1839
+India,2022,Cybercrime,Woman,4772
+India,2022,Human Trafficking,Girl-Child,605
+India,2023,Physical Abuse,Woman,5861
+India,2023,Sexual Harassment,Woman,3183
+India,2023,Cybercrime,Woman,4243
+India,2023,Child Marriage,Girl-Child,7128
+India,2024,Cybercrime,Girl-Child,1648
+India,2024,Human Trafficking,Girl-Child,592
+India,2025,Rape,Girl-Child,2308
+India,2025,Child Sexual Abuse,Girl-Child,2476
+India,2025,Attempt to Rape,Woman,1437
+India,2025,Human Trafficking,Woman,1634
+India,2019,Domestic Violence,Woman,11116
+India,2019,Rape,Girl-Child,1529
+India,2019,Attempt to Rape,Woman,792
+India,2019,Child Marriage,Girl-Child,5896
+India,2020,Rape,Girl-Child,1103
+India,2020,Physical Abuse,Woman,3955
+India,2020,Child Sexual Abuse,Girl-Child,1870
+India,2020,Sexual Harassment,Boy-Child,76
+India,2021,Human Trafficking,Woman,706
+India,2021,Child Marriage,Girl-Child,6553
+India,2022,Cybercrime,Woman,2682
+India,2022,Child Marriage,Boy-Child,260
+India,2023,Physical Abuse,Woman,5673
+India,2023,Attempt to Rape,Girl-Child,757
+India,2023,Child Marriage,Girl-Child,8655
+India,2024,Cybercrime,Woman,5424
+India,2024,Human Trafficking,Girl-Child,647
+India,2025,Physical Abuse,Woman,5441
+India,2025,Child Sexual Abuse,Girl-Child,1784
+India,2025,Attempt to Rape,Woman,1142
+India,2019,Child Sexual Abuse,Girl-Child,1612
+India,2019,Cybercrime,Woman,1855
+India,2019,Attempt to Rape,Girl-Child,643
+India,2020,Domestic Violence,Woman,9729
+India,2020,Physical Abuse,Woman,5102
+India,2020,Child Sexual Abuse,Boy-Child,671
+India,2020,Sexual Harassment,Woman,1330
+India,2020,Human Trafficking,Woman,487
+India,2020,Child Marriage,Girl-Child,5271
+India,2021,Rape,Woman,1316
+India,2021,Physical Abuse,Girl-Child,1311
+India,2021,Attempt to Rape,Woman,864
+India,2021,Human Trafficking,Woman,446
+India,2021,Child Marriage,Girl-Child,5199
+India,2022,Child Marriage,Girl-Child,6525
+India,2023,Domestic Violence,Girl-Child,1380
+India,2023,Rape,Girl-Child,1983
+India,2023,Cybercrime,Woman,6832
+India,2023,Human Trafficking,Girl-Child,457
+India,2024,Domestic Violence,Woman,10836
+India,2024,Rape,Girl-Child,894
+India,2024,Physical Abuse,Woman,5178
+India,2024,Attempt to Rape,Girl-Child,643
+India,2024,Human Trafficking,Woman,762
+India,2025,Physical Abuse,Woman,4304
+India,2025,Child Sexual Abuse,Girl-Child,1603
+India,2025,Sexual Harassment,Woman,2600
+India,2025,Child Marriage,Girl-Child,8277
+India,2019,Attempt to Rape,Woman,638
+India,2019,Human Trafficking,Woman,420
+India,2020,Domestic Violence,Woman,5467
+India,2020,Physical Abuse,Woman,2664
+India,2020,Sexual Harassment,Woman,1240
+India,2020,Cybercrime,Woman,1702
+India,2020,Human Trafficking,Woman,456
+India,2021,Rape,Girl-Child,1279
+India,2021,Sexual Harassment,Woman,1178
+India,2021,Attempt to Rape,Woman,520
+India,2021,Child Marriage,Girl-Child,4463
+India,2022,Physical Abuse,Man,551
+India,2022,Child Sexual Abuse,Boy-Child,1253
+India,2022,Sexual Harassment,Man,139
+India,2022,Human Trafficking,Woman,631
+India,2023,Domestic Violence,Woman,7562
+India,2023,Physical Abuse,Man,865
+India,2024,Rape,Girl-Child,1260
+India,2024,Physical Abuse,Woman,3458
+India,2024,Child Sexual Abuse,Girl-Child,1309
+India,2024,Sexual Harassment,Woman,1430
+India,2025,Physical Abuse,Woman,4482
+India,2025,Human Trafficking,Woman,515
+India,2025,Child Marriage,Woman,991
+Pakistan,2019,Domestic Violence,Girl-Child,63
+Pakistan,2019,Child Sexual Abuse,Girl-Child,166
+Pakistan,2019,Human Trafficking,Woman,141
+Pakistan,2020,Child Sexual Abuse,Girl-Child,131
+Pakistan,2021,Sexual Harassment,Woman,110
+Pakistan,2021,Cybercrime,Woman,45
+Pakistan,2021,Human Trafficking,Girl-Child,89
+Pakistan,2021,Child Marriage,Girl-Child,144
+Pakistan,2022,Domestic Violence,Woman,953
+Pakistan,2022,Rape,Woman,389
+Pakistan,2022,Physical Abuse,Boy-Child,155
+Pakistan,2022,Cybercrime,Woman,88
+Pakistan,2022,Human Trafficking,Girl-Child,95
+Pakistan,2023,Domestic Violence,Woman,899
+Pakistan,2023,Physical Abuse,Girl-Child,79
+Pakistan,2023,Child Sexual Abuse,Girl-Child,331
+Pakistan,2023,Cybercrime,Woman,136
+Pakistan,2023,Attempt to Rape,Woman,79
+Pakistan,2024,Domestic Violence,Woman,1162
+Pakistan,2024,Physical Abuse,Woman,592
+Pakistan,2024,Sexual Harassment,Woman,147
+Pakistan,2024,Attempt to Rape,Girl-Child,61
+Pakistan,2025,Rape,Girl-Child,523
+Pakistan,2025,Child Sexual Abuse,Boy-Child,165
+Pakistan,2025,Cybercrime,Woman,198
+Pakistan,2025,Human Trafficking,Woman,201
+Pakistan,2025,Child Marriage,Girl-Child,278
+Pakistan,2019,Cybercrime,Woman,21
+Pakistan,2019,Attempt to Rape,Girl-Child,29
+Pakistan,2019,Human Trafficking,Woman,94
+Pakistan,2020,Child Marriage,Woman,14
+Pakistan,2021,Physical Abuse,Man,28
+Pakistan,2021,Child Sexual Abuse,Boy-Child,67
+Pakistan,2021,Sexual Harassment,Boy-Child,3
+Pakistan,2021,Human Trafficking,Woman,64
+Pakistan,2021,Child Marriage,Girl-Child,92
+Pakistan,2022,Domestic Violence,Woman,758
+Pakistan,2022,Rape,Girl-Child,128
+Pakistan,2022,Cybercrime,Girl-Child,12
+Pakistan,2022,Human Trafficking,Girl-Child,57
+Pakistan,2023,Rape,Woman,246
+Pakistan,2023,Sexual Harassment,Woman,132
+Pakistan,2023,Attempt to Rape,Girl-Child,40
+Pakistan,2024,Physical Abuse,Woman,324
+Pakistan,2024,Cybercrime,Woman,97
+Pakistan,2024,Human Trafficking,Girl-Child,63
+Pakistan,2024,Child Marriage,Girl-Child,136
+Pakistan,2025,Physical Abuse,Boy-Child,124
+Pakistan,2025,Child Sexual Abuse,Boy-Child,140
+Pakistan,2025,Attempt to Rape,Woman,60
+Pakistan,2025,Human Trafficking,Boy-Child,14
+Pakistan,2025,Child Marriage,Woman,42
+Pakistan,2019,Domestic Violence,Woman,492
+Pakistan,2019,Sexual Harassment,Woman,67
+Pakistan,2019,Cybercrime,Woman,10
+Pakistan,2019,Human Trafficking,Girl-Child,29
+Pakistan,2020,Domestic Violence,Girl-Child,23
+Pakistan,2020,Rape,Boy-Child,5
+Pakistan,2020,Child Sexual Abuse,Girl-Child,67
+Pakistan,2020,Cybercrime,Woman,15
+Pakistan,2020,Attempt to Rape,Woman,20
+Pakistan,2020,Child Marriage,Woman,10
+Pakistan,2021,Cybercrime,Woman,13
+Pakistan,2021,Attempt to Rape,Woman,25
+Pakistan,2021,Human Trafficking,Woman,40
+Pakistan,2022,Domestic Violence,Woman,385
+Pakistan,2022,Child Sexual Abuse,Boy-Child,41
+Pakistan,2022,Cybercrime,Woman,27
+Pakistan,2023,Rape,Woman,123
+Pakistan,2023,Human Trafficking,Girl-Child,33
+Pakistan,2024,Physical Abuse,Woman,273
+Pakistan,2024,Child Sexual Abuse,Woman,6
+Pakistan,2024,Sexual Harassment,Woman,61
+Pakistan,2024,Cybercrime,Woman,89
+Pakistan,2024,Child Marriage,Girl-Child,145
+Pakistan,2025,Physical Abuse,Girl-Child,46
+Pakistan,2025,Sexual Harassment,Woman,88
+Pakistan,2019,Domestic Violence,Woman,255
+Pakistan,2019,Physical Abuse,Man,15
+Pakistan,2019,Sexual Harassment,Woman,23
+Pakistan,2019,Cybercrime,Woman,6
+Pakistan,2019,Human Trafficking,Boy-Child,3
+Pakistan,2020,Sexual Harassment,Woman,30
+Pakistan,2020,Attempt to Rape,Woman,12
+Pakistan,2020,Human Trafficking,Boy-Child,2
+Pakistan,2021,Domestic Violence,Woman,167
+Pakistan,2021,Rape,Girl-Child,58
+Pakistan,2021,Cybercrime,Woman,10
+Pakistan,2021,Human Trafficking,Woman,40
+Pakistan,2021,Child Marriage,Girl-Child,39
+Pakistan,2022,Physical Abuse,Woman,92
+Pakistan,2022,Attempt to Rape,Girl-Child,16
+Pakistan,2022,Human Trafficking,Woman,44
+Pakistan,2023,Rape,Woman,116
+Pakistan,2023,Attempt to Rape,Boy-Child,1
+Pakistan,2024,Domestic Violence,Woman,326
+Pakistan,2024,Rape,Woman,102
+Pakistan,2024,Physical Abuse,Boy-Child,45
+Pakistan,2024,Sexual Harassment,Woman,44
+Pakistan,2024,Cybercrime,Woman,52
+Pakistan,2025,Physical Abuse,Boy-Child,69
+Pakistan,2025,Attempt to Rape,Woman,34
+Pakistan,2019,Physical Abuse,Girl-Child,7
+Pakistan,2019,Cybercrime,Boy-Child,1
+Pakistan,2019,Attempt to Rape,Woman,10
+Pakistan,2020,Domestic Violence,Woman,107
+Pakistan,2020,Rape,Girl-Child,29
+Pakistan,2020,Child Sexual Abuse,Boy-Child,10
+Pakistan,2020,Attempt to Rape,Girl-Child,6
+Pakistan,2020,Human Trafficking,Girl-Child,11
+Pakistan,2021,Physical Abuse,Woman,30
+Pakistan,2021,Child Sexual Abuse,Girl-Child,22
+Pakistan,2021,Cybercrime,Woman,7
+Pakistan,2021,Attempt to Rape,Woman,9
+Pakistan,2022,Rape,Woman,43
+Pakistan,2022,Child Sexual Abuse,Girl-Child,25
+Pakistan,2022,Sexual Harassment,Woman,16
+Pakistan,2022,Cybercrime,Woman,9
+Pakistan,2022,Attempt to Rape,Woman,13
+Pakistan,2023,Rape,Woman,36
+Pakistan,2023,Child Sexual Abuse,Girl-Child,27
+Pakistan,2023,Human Trafficking,Woman,27
+Pakistan,2024,Child Sexual Abuse,Man,1
+Pakistan,2024,Cybercrime,Woman,19
+Pakistan,2024,Human Trafficking,Woman,22
+Pakistan,2024,Child Marriage,Girl-Child,38
+Pakistan,2025,Rape,Girl-Child,84
+Pakistan,2019,Rape,Girl-Child,18
+Pakistan,2019,Human Trafficking,Woman,15
+Pakistan,2020,Domestic Violence,Woman,83
+Pakistan,2020,Physical Abuse,Boy-Child,8
+Pakistan,2020,Child Sexual Abuse,Boy-Child,7
+Pakistan,2020,Child Marriage,Girl-Child,13
+Pakistan,2021,Domestic Violence,Woman,131
+Pakistan,2021,Rape,Woman,34
+Pakistan,2021,Physical Abuse,Woman,36
+Pakistan,2021,Human Trafficking,Woman,15
+Pakistan,2021,Child Marriage,Girl-Child,16
+Pakistan,2022,Physical Abuse,Boy-Child,17
+Pakistan,2023,Domestic Violence,Girl-Child,13
+Pakistan,2023,Cybercrime,Woman,12
+Pakistan,2023,Human Trafficking,Woman,16
+Pakistan,2024,Domestic Violence,Woman,136
+Pakistan,2024,Child Sexual Abuse,Girl-Child,23
+Pakistan,2024,Attempt to Rape,Woman,13
+Pakistan,2024,Child Marriage,Girl-Child,21
+Pakistan,2025,Physical Abuse,Boy-Child,27
+Pakistan,2025,Child Sexual Abuse,Boy-Child,18
+Pakistan,2025,Sexual Harassment,Woman,24
+Pakistan,2025,Cybercrime,Girl-Child,7
+Pakistan,2025,Child Marriage,Girl-Child,42
+Pakistan,2019,Domestic Violence,Woman,62
+Pakistan,2019,Rape,Girl-Child,9
+Pakistan,2019,Child Sexual Abuse,Girl-Child,10
+Pakistan,2019,Cybercrime,Woman,1
+Pakistan,2019,Human Trafficking,Woman,7
+Pakistan,2020,Physical Abuse,Woman,22
+Pakistan,2020,Sexual Harassment,Boy-Child,1
+Pakistan,2021,Domestic Violence,Woman,53
+Pakistan,2021,Physical Abuse,Boy-Child,6
+Pakistan,2021,Attempt to Rape,Woman,3
+Pakistan,2021,Child Marriage,Man,1
+Pakistan,2022,Rape,Girl-Child,16
+Pakistan,2022,Physical Abuse,Man,3
+Pakistan,2022,Child Sexual Abuse,Girl-Child,16
+Pakistan,2022,Cybercrime,Boy-Child,1
+Pakistan,2022,Attempt to Rape,Woman,2
+Pakistan,2022,Human Trafficking,Woman,9
+Pakistan,2023,Physical Abuse,Boy-Child,9
+Pakistan,2023,Child Sexual Abuse,Boy-Child,9
+Pakistan,2023,Cybercrime,Woman,9
+Pakistan,2023,Human Trafficking,Woman,7
+Pakistan,2024,Domestic Violence,Woman,90
+Pakistan,2024,Attempt to Rape,Girl-Child,5
+Pakistan,2025,Rape,Woman,25
+Pakistan,2025,Sexual Harassment,Woman,17
+Pakistan,2025,Attempt to Rape,Woman,7
+Pakistan,2025,Human Trafficking,Woman,16
+Pakistan,2025,Child Marriage,Girl-Child,14
+Bangladesh,2019,Domestic Violence,Woman,1391
+Bangladesh,2019,Cybercrime,Woman,16
+Bangladesh,2020,Cybercrime,Woman,16
+Bangladesh,2020,Attempt to Rape,Woman,44
+Bangladesh,2020,Human Trafficking,Boy-Child,11
+Bangladesh,2020,Child Marriage,Girl-Child,239
+Bangladesh,2021,Child Sexual Abuse,Girl-Child,189
+Bangladesh,2021,Sexual Harassment,Woman,137
+Bangladesh,2021,Attempt to Rape,Woman,53
+Bangladesh,2022,Domestic Violence,Woman,1606
+Bangladesh,2022,Rape,Girl-Child,547
+Bangladesh,2022,Child Sexual Abuse,Boy-Child,158
+Bangladesh,2022,Sexual Harassment,Woman,191
+Bangladesh,2022,Cybercrime,Girl-Child,10
+Bangladesh,2022,Human Trafficking,Girl-Child,75
+Bangladesh,2023,Physical Abuse,Girl-Child,110
+Bangladesh,2023,Sexual Harassment,Girl-Child,37
+Bangladesh,2023,Child Marriage,Girl-Child,404
+Bangladesh,2024,Child Sexual Abuse,Girl-Child,364
+Bangladesh,2024,Sexual Harassment,Woman,184
+Bangladesh,2025,Physical Abuse,Boy-Child,263
+Bangladesh,2025,Human Trafficking,Woman,226
+Bangladesh,2025,Child Marriage,Boy-Child,42
+Bangladesh,2019,Physical Abuse,Girl-Child,49
+Bangladesh,2019,Child Sexual Abuse,Girl-Child,72
+Bangladesh,2019,Sexual Harassment,Woman,89
+Bangladesh,2019,Cybercrime,Woman,9
+Bangladesh,2019,Attempt to Rape,Girl-Child,25
+Bangladesh,2020,Rape,Woman,465
+Bangladesh,2020,Physical Abuse,Woman,125
+Bangladesh,2020,Child Marriage,Girl-Child,134
+Bangladesh,2021,Domestic Violence,Woman,707
+Bangladesh,2021,Rape,Man,14
+Bangladesh,2021,Child Sexual Abuse,Girl-Child,130
+Bangladesh,2021,Sexual Harassment,Woman,87
+Bangladesh,2021,Attempt to Rape,Woman,40
+Bangladesh,2022,Sexual Harassment,Woman,80
+Bangladesh,2022,Human Trafficking,Woman,63
+Bangladesh,2022,Child Marriage,Girl-Child,233
+Bangladesh,2023,Physical Abuse,Woman,299
+Bangladesh,2023,Child Sexual Abuse,Girl-Child,167
+Bangladesh,2023,Cybercrime,Woman,37
+Bangladesh,2024,Domestic Violence,Woman,1182
+Bangladesh,2024,Attempt to Rape,Girl-Child,37
+Bangladesh,2025,Domestic Violence,Woman,1405
+Bangladesh,2025,Child Sexual Abuse,Boy-Child,139
+Bangladesh,2025,Sexual Harassment,Woman,98
+Bangladesh,2019,Sexual Harassment,Woman,46
+Bangladesh,2019,Cybercrime,Girl-Child,1
+Bangladesh,2020,Domestic Violence,Woman,484
+Bangladesh,2020,Rape,Girl-Child,210
+Bangladesh,2020,Sexual Harassment,Woman,43
+Bangladesh,2020,Attempt to Rape,Woman,20
+Bangladesh,2020,Human Trafficking,Woman,51
+Bangladesh,2021,Physical Abuse,Woman,204
+Bangladesh,2022,Rape,Woman,274
+Bangladesh,2022,Physical Abuse,Man,24
+Bangladesh,2023,Domestic Violence,Girl-Child,52
+Bangladesh,2023,Physical Abuse,Woman,149
+Bangladesh,2023,Child Sexual Abuse,Boy-Child,73
+Bangladesh,2023,Cybercrime,Woman,26
+Bangladesh,2023,Attempt to Rape,Woman,31
+Bangladesh,2023,Human Trafficking,Woman,85
+Bangladesh,2024,Domestic Violence,Woman,971
+Bangladesh,2024,Rape,Woman,558
+Bangladesh,2024,Child Sexual Abuse,Boy-Child,86
+Bangladesh,2024,Sexual Harassment,Woman,110
+Bangladesh,2025,Domestic Violence,Girl-Child,85
+Bangladesh,2019,Physical Abuse,Woman,98
+Bangladesh,2019,Sexual Harassment,Woman,45
+Bangladesh,2019,Cybercrime,Man,1
+Bangladesh,2019,Attempt to Rape,Girl-Child,11
+Bangladesh,2020,Child Sexual Abuse,Girl-Child,61
+Bangladesh,2020,Human Trafficking,Woman,46
+Bangladesh,2021,Physical Abuse,Girl-Child,57
+Bangladesh,2021,Human Trafficking,Woman,42
+Bangladesh,2021,Child Marriage,Woman,36
+Bangladesh,2022,Domestic Violence,Woman,542
+Bangladesh,2022,Physical Abuse,Boy-Child,79
+Bangladesh,2022,Sexual Harassment,Girl-Child,10
+Bangladesh,2022,Attempt to Rape,Woman,17
+Bangladesh,2023,Domestic Violence,Woman,895
+Bangladesh,2023,Attempt to Rape,Girl-Child,20
+Bangladesh,2023,Human Trafficking,Woman,69
+Bangladesh,2023,Child Marriage,Girl-Child,135
+Bangladesh,2024,Domestic Violence,Woman,668
+Bangladesh,2024,Rape,Woman,503
+Bangladesh,2024,Physical Abuse,Woman,178
+Bangladesh,2024,Cybercrime,Girl-Child,7
+Bangladesh,2024,Attempt to Rape,Girl-Child,25
+Bangladesh,2024,Human Trafficking,Woman,109
+Bangladesh,2025,Rape,Girl-Child,362
+Bangladesh,2025,Child Sexual Abuse,Boy-Child,65
+Bangladesh,2025,Attempt to Rape,Girl-Child,28
+Bangladesh,2019,Domestic Violence,Woman,414
+Bangladesh,2019,Rape,Girl-Child,225
+Bangladesh,2019,Human Trafficking,Woman,49
+Bangladesh,2020,Physical Abuse,Man,14
+Bangladesh,2020,Child Marriage,Girl-Child,94
+Bangladesh,2021,Child Sexual Abuse,Girl-Child,96
+Bangladesh,2021,Cybercrime,Woman,11
+Bangladesh,2021,Attempt to Rape,Girl-Child,13
+Bangladesh,2022,Domestic Violence,Woman,542
+Bangladesh,2022,Child Sexual Abuse,Boy-Child,65
+Bangladesh,2022,Child Marriage,Girl-Child,114
+Bangladesh,2023,Physical Abuse,Girl-Child,37
+Bangladesh,2023,Child Sexual Abuse,Girl-Child,85
+Bangladesh,2023,Cybercrime,Boy-Child,2
+Bangladesh,2023,Attempt to Rape,Woman,20
+Bangladesh,2023,Human Trafficking,Woman,49
+Bangladesh,2024,Physical Abuse,Boy-Child,46
+Bangladesh,2024,Child Sexual Abuse,Girl-Child,72
+Bangladesh,2024,Sexual Harassment,Woman,59
+Bangladesh,2024,Cybercrime,Girl-Child,6
+Bangladesh,2025,Domestic Violence,Woman,838
+Bangladesh,2019,Rape,Woman,239
+Bangladesh,2019,Physical Abuse,Woman,92
+Bangladesh,2019,Human Trafficking,Woman,40
+Bangladesh,2020,Domestic Violence,Woman,282
+Bangladesh,2020,Rape,Girl-Child,131
+Bangladesh,2020,Attempt to Rape,Girl-Child,10
+Bangladesh,2021,Domestic Violence,Woman,479
+Bangladesh,2021,Child Sexual Abuse,Boy-Child,38
+Bangladesh,2021,Sexual Harassment,Woman,53
+Bangladesh,2021,Cybercrime,Boy-Child,1
+Bangladesh,2021,Human Trafficking,Woman,42
+Bangladesh,2021,Child Marriage,Girl-Child,175
+Bangladesh,2022,Physical Abuse,Woman,136
+Bangladesh,2022,Attempt to Rape,Girl-Child,19
+Bangladesh,2022,Child Marriage,Girl-Child,112
+Bangladesh,2023,Human Trafficking,Boy-Child,7
+Bangladesh,2024,Physical Abuse,Woman,158
+Bangladesh,2024,Child Sexual Abuse,Girl-Child,83
+Bangladesh,2025,Rape,Woman,278
+Bangladesh,2025,Child Sexual Abuse,Girl-Child,110
+Bangladesh,2019,Domestic Violence,Woman,281
+Bangladesh,2019,Human Trafficking,Woman,40
+Bangladesh,2020,Domestic Violence,Woman,367
+Bangladesh,2020,Rape,Woman,185
+Bangladesh,2020,Child Sexual Abuse,Boy-Child,26
+Bangladesh,2020,Cybercrime,Boy-Child,1
+Bangladesh,2020,Human Trafficking,Girl-Child,19
+Bangladesh,2021,Domestic Violence,Woman,481
+Bangladesh,2021,Physical Abuse,Boy-Child,27
+Bangladesh,2021,Child Sexual Abuse,Boy-Child,38
+Bangladesh,2021,Attempt to Rape,Girl-Child,7
+Bangladesh,2021,Human Trafficking,Woman,33
+Bangladesh,2022,Domestic Violence,Woman,559
+Bangladesh,2022,Child Sexual Abuse,Girl-Child,74
+Bangladesh,2022,Sexual Harassment,Woman,36
+Bangladesh,2022,Child Marriage,Boy-Child,4
+Bangladesh,2023,Cybercrime,Woman,8
+Bangladesh,2023,Attempt to Rape,Woman,19
+Bangladesh,2024,Human Trafficking,Girl-Child,62
+Bangladesh,2024,Child Marriage,Girl-Child,161
+Bangladesh,2025,Domestic Violence,Woman,502
+Bangladesh,2025,Rape,Woman,321
+Bangladesh,2025,Attempt to Rape,Girl-Child,13
+Bangladesh,2025,Human Trafficking,Girl-Child,37
+Bangladesh,2019,Physical Abuse,Girl-Child,21
+Bangladesh,2019,Human Trafficking,Woman,29
+Bangladesh,2020,Cybercrime,Woman,4
+Bangladesh,2021,Domestic Violence,Woman,370
+Bangladesh,2021,Sexual Harassment,Girl-Child,7
+Bangladesh,2021,Cybercrime,Woman,5
+Bangladesh,2021,Human Trafficking,Girl-Child,29
+Bangladesh,2022,Rape,Woman,325
+Bangladesh,2022,Cybercrime,Woman,8
+Bangladesh,2022,Attempt to Rape,Woman,12
+Bangladesh,2023,Domestic Violence,Woman,548
+Bangladesh,2023,Physical Abuse,Woman,103
+Bangladesh,2023,Child Sexual Abuse,Girl-Child,83
+Bangladesh,2023,Cybercrime,Girl-Child,3
+Bangladesh,2023,Child Marriage,Girl-Child,135
+Bangladesh,2024,Physical Abuse,Woman,143
+Bangladesh,2024,Sexual Harassment,Woman,47
+Bangladesh,2024,Cybercrime,Boy-Child,3
+Bangladesh,2024,Attempt to Rape,Woman,19
+Bangladesh,2024,Human Trafficking,Woman,46
+Bangladesh,2024,Child Marriage,Woman,24
+Bangladesh,2025,Child Sexual Abuse,Boy-Child,52
+Bangladesh,2025,Cybercrime,Girl-Child,4
+Bangladesh,2025,Human Trafficking,Girl-Child,41
+Bangladesh,2025,Child Marriage,Girl-Child,131
+Nepal,2019,Domestic Violence,Woman,4001
+Nepal,2019,Physical Abuse,Woman,58
+Nepal,2019,Child Sexual Abuse,Boy-Child,36
+Nepal,2019,Attempt to Rape,Girl-Child,49
+Nepal,2020,Sexual Harassment,Woman,24
+Nepal,2020,Cybercrime,Woman,7
+Nepal,2020,Attempt to Rape,Girl-Child,50
+Nepal,2021,Rape,Woman,317
+Nepal,2021,Child Sexual Abuse,Girl-Child,63
+Nepal,2021,Human Trafficking,Girl-Child,10
+Nepal,2022,Rape,Woman,301
+Nepal,2022,Human Trafficking,Woman,18
+Nepal,2022,Child Marriage,Girl-Child,48
+Nepal,2023,Domestic Violence,Woman,4608
+Nepal,2023,Rape,Girl-Child,367
+Nepal,2023,Human Trafficking,Woman,20
+Nepal,2024,Child Sexual Abuse,Boy-Child,79
+Nepal,2024,Attempt to Rape,Girl-Child,86
+Nepal,2025,Physical Abuse,Man,20
+Nepal,2025,Sexual Harassment,Girl-Child,7
+Nepal,2025,Human Trafficking,Woman,18
+Nepal,2019,Physical Abuse,Woman,47
+Nepal,2019,Cybercrime,Woman,3
+Nepal,2020,Rape,Girl-Child,148
+Nepal,2020,Physical Abuse,Woman,51
+Nepal,2020,Child Sexual Abuse,Girl-Child,39
+Nepal,2020,Human Trafficking,Girl-Child,4
+Nepal,2020,Child Marriage,Girl-Child,28
+Nepal,2021,Sexual Harassment,Woman,26
+Nepal,2021,Attempt to Rape,Woman,66
+Nepal,2022,Physical Abuse,Girl-Child,16
+Nepal,2022,Child Sexual Abuse,Girl-Child,58
+Nepal,2022,Attempt to Rape,Girl-Child,51
+Nepal,2022,Human Trafficking,Girl-Child,6
+Nepal,2023,Domestic Violence,Woman,2911
+Nepal,2023,Child Sexual Abuse,Girl-Child,56
+Nepal,2023,Cybercrime,Woman,12
+Nepal,2023,Child Marriage,Girl-Child,35
+Nepal,2024,Domestic Violence,Man,168
+Nepal,2024,Rape,Girl-Child,330
+Nepal,2024,Child Sexual Abuse,Boy-Child,41
+Nepal,2024,Cybercrime,Girl-Child,4
+Nepal,2024,Attempt to Rape,Woman,93
+Nepal,2025,Domestic Violence,Woman,2155
+Nepal,2025,Child Sexual Abuse,Girl-Child,50
+Nepal,2019,Domestic Violence,Woman,1807
+Nepal,2019,Sexual Harassment,Boy-Child,1
+Nepal,2019,Cybercrime,Woman,4
+Nepal,2019,Child Marriage,Boy-Child,1
+Nepal,2020,Sexual Harassment,Woman,11
+Nepal,2020,Attempt to Rape,Girl-Child,25
+Nepal,2021,Rape,Woman,242
+Nepal,2021,Cybercrime,Woman,8
+Nepal,2022,Domestic Violence,Woman,1960
+Nepal,2022,Sexual Harassment,Woman,20
+Nepal,2022,Attempt to Rape,Woman,87
+Nepal,2022,Child Marriage,Girl-Child,18
+Nepal,2023,Child Sexual Abuse,Girl-Child,36
+Nepal,2023,Human Trafficking,Woman,9
+Nepal,2024,Attempt to Rape,Woman,58
+Nepal,2024,Human Trafficking,Woman,13
+Nepal,2024,Child Marriage,Girl-Child,31
+Nepal,2025,Physical Abuse,Boy-Child,20
+Nepal,2025,Sexual Harassment,Woman,29
+Nepal,2025,Child Marriage,Woman,7
+Nepal,2019,Domestic Violence,Woman,2110
+Nepal,2019,Physical Abuse,Woman,32
+Nepal,2019,Child Sexual Abuse,Girl-Child,21
+Nepal,2019,Sexual Harassment,Woman,16
+Nepal,2019,Attempt to Rape,Girl-Child,30
+Nepal,2020,Domestic Violence,Girl-Child,156
+Nepal,2020,Sexual Harassment,Girl-Child,1
+Nepal,2020,Cybercrime,Girl-Child,1
+Nepal,2021,Rape,Girl-Child,123
+Nepal,2021,Child Sexual Abuse,Girl-Child,31
+Nepal,2021,Sexual Harassment,Woman,13
+Nepal,2022,Domestic Violence,Woman,2102
+Nepal,2022,Physical Abuse,Boy-Child,18
+Nepal,2022,Child Sexual Abuse,Girl-Child,28
+Nepal,2023,Physical Abuse,Boy-Child,20
+Nepal,2023,Child Sexual Abuse,Boy-Child,23
+Nepal,2023,Human Trafficking,Girl-Child,4
+Nepal,2024,Rape,Woman,234
+Nepal,2024,Child Sexual Abuse,Girl-Child,30
+Nepal,2024,Sexual Harassment,Woman,18
+Nepal,2024,Attempt to Rape,Woman,59
+Nepal,2024,Human Trafficking,Girl-Child,4
+Nepal,2025,Rape,Girl-Child,177
+Nepal,2025,Physical Abuse,Boy-Child,18
+Nepal,2025,Sexual Harassment,Girl-Child,3
+Nepal,2025,Child Marriage,Girl-Child,34
+Nepal,2019,Child Sexual Abuse,Boy-Child,12
+Nepal,2019,Sexual Harassment,Woman,7
+Nepal,2019,Cybercrime,Man,1
+Nepal,2019,Attempt to Rape,Woman,54
+Nepal,2020,Human Trafficking,Woman,4
+Nepal,2020,Child Marriage,Girl-Child,9
+Nepal,2021,Child Sexual Abuse,Girl-Child,22
+Nepal,2021,Cybercrime,Woman,4
+Nepal,2021,Attempt to Rape,Girl-Child,23
+Nepal,2021,Human Trafficking,Woman,5
+Nepal,2022,Domestic Violence,Woman,1723
+Nepal,2022,Sexual Harassment,Woman,16
+Nepal,2022,Cybercrime,Woman,4
+Nepal,2022,Human Trafficking,Woman,8
+Nepal,2023,Sexual Harassment,Man,2
+Nepal,2023,Attempt to Rape,Woman,39
+Nepal,2024,Physical Abuse,Boy-Child,17
+Nepal,2024,Cybercrime,Woman,9
+Nepal,2024,Child Marriage,Girl-Child,24
+Nepal,2025,Domestic Violence,Woman,1374
+Nepal,2025,Rape,Girl-Child,133
+Nepal,2025,Child Sexual Abuse,Girl-Child,26
+Nepal,2025,Cybercrime,Girl-Child,5
+Nepal,2025,Attempt to Rape,Woman,43
+Nepal,2019,Rape,Woman,91
+Nepal,2019,Child Sexual Abuse,Girl-Child,8
+Nepal,2019,Attempt to Rape,Girl-Child,13
+Nepal,2020,Domestic Violence,Woman,639
+Nepal,2020,Physical Abuse,Boy-Child,5
+Nepal,2020,Child Sexual Abuse,Boy-Child,7
+Nepal,2020,Sexual Harassment,Woman,6
+Nepal,2020,Child Marriage,Girl-Child,6
+Nepal,2021,Child Sexual Abuse,Girl-Child,10
+Nepal,2021,Sexual Harassment,Woman,5
+Nepal,2021,Cybercrime,Woman,1
+Nepal,2022,Domestic Violence,Woman,788
+Nepal,2022,Sexual Harassment,Man,1
+Nepal,2022,Cybercrime,Woman,1
+Nepal,2023,Domestic Violence,Woman,608
+Nepal,2023,Rape,Woman,83
+Nepal,2023,Human Trafficking,Woman,3
+Nepal,2024,Domestic Violence,Woman,512
+Nepal,2024,Child Sexual Abuse,Girl-Child,16
+Nepal,2024,Human Trafficking,Woman,3
+Nepal,2024,Child Marriage,Girl-Child,8
+Nepal,2025,Rape,Woman,82
+Nepal,2025,Physical Abuse,Woman,26
+Nepal,2025,Cybercrime,Woman,8
+Nepal,2019,Domestic Violence,Woman,916
+Nepal,2019,Rape,Man,2
+Nepal,2019,Physical Abuse,Man,2
+Nepal,2019,Cybercrime,Woman,1
+Nepal,2019,Attempt to Rape,Woman,19
+Nepal,2020,Rape,Woman,60
+Nepal,2020,Human Trafficking,Woman,3
+Nepal,2021,Rape,Boy-Child,2
+Nepal,2021,Cybercrime,Boy-Child,1
+Nepal,2021,Attempt to Rape,Girl-Child,10
+Nepal,2021,Child Marriage,Girl-Child,8
+Nepal,2022,Domestic Violence,Woman,828
+Nepal,2022,Attempt to Rape,Woman,17
+Nepal,2022,Child Marriage,Woman,1
+Nepal,2023,Domestic Violence,Man,49
+Nepal,2023,Rape,Woman,68
+Nepal,2023,Human Trafficking,Woman,3
+Nepal,2024,Child Sexual Abuse,Boy-Child,6
+Nepal,2024,Sexual Harassment,Woman,6
+Nepal,2025,Rape,Girl-Child,49
+Nepal,2025,Physical Abuse,Girl-Child,3
+Nepal,2025,Sexual Harassment,Woman,5
+Nepal,2025,Cybercrime,Woman,4
+Nepal,2025,Child Marriage,Girl-Child,8
+Sri Lanka,2019,Domestic Violence,Man,63
+Sri Lanka,2019,Physical Abuse,Boy-Child,59
+Sri Lanka,2019,Sexual Harassment,Woman,90
+Sri Lanka,2019,Cybercrime,Woman,45
+Sri Lanka,2019,Attempt to Rape,Girl-Child,28
+Sri Lanka,2019,Human Trafficking,Woman,16
+Sri Lanka,2019,Child Marriage,Woman,14
+Sri Lanka,2020,Rape,Woman,182
+Sri Lanka,2020,Physical Abuse,Woman,130
+Sri Lanka,2020,Sexual Harassment,Woman,127
+Sri Lanka,2020,Cybercrime,Girl-Child,15
+Sri Lanka,2020,Child Marriage,Woman,16
+Sri Lanka,2021,Domestic Violence,Woman,682
+Sri Lanka,2021,Rape,Woman,189
+Sri Lanka,2021,Child Sexual Abuse,Girl-Child,119
+Sri Lanka,2022,Physical Abuse,Woman,172
+Sri Lanka,2022,Attempt to Rape,Woman,31
+Sri Lanka,2022,Human Trafficking,Woman,28
+Sri Lanka,2022,Child Marriage,Girl-Child,82
+Sri Lanka,2023,Physical Abuse,Boy-Child,81
+Sri Lanka,2023,Sexual Harassment,Woman,138
+Sri Lanka,2024,Domestic Violence,Woman,1338
+Sri Lanka,2024,Physical Abuse,Woman,145
+Sri Lanka,2024,Human Trafficking,Woman,20
+Sri Lanka,2025,Domestic Violence,Woman,980
+Sri Lanka,2025,Rape,Girl-Child,308
+Sri Lanka,2025,Child Sexual Abuse,Girl-Child,198
+Sri Lanka,2025,Cybercrime,Woman,252
+Sri Lanka,2019,Child Sexual Abuse,Boy-Child,31
+Sri Lanka,2019,Sexual Harassment,Man,5
+Sri Lanka,2020,Physical Abuse,Boy-Child,34
+Sri Lanka,2020,Child Sexual Abuse,Girl-Child,61
+Sri Lanka,2020,Cybercrime,Woman,27
+Sri Lanka,2020,Human Trafficking,Girl-Child,4
+Sri Lanka,2021,Rape,Woman,111
+Sri Lanka,2021,Child Sexual Abuse,Girl-Child,75
+Sri Lanka,2021,Sexual Harassment,Girl-Child,13
+Sri Lanka,2021,Cybercrime,Woman,42
+Sri Lanka,2021,Attempt to Rape,Girl-Child,7
+Sri Lanka,2021,Child Marriage,Girl-Child,22
+Sri Lanka,2022,Rape,Woman,146
+Sri Lanka,2022,Sexual Harassment,Woman,87
+Sri Lanka,2022,Attempt to Rape,Woman,14
+Sri Lanka,2023,Child Marriage,Girl-Child,34
+Sri Lanka,2024,Physical Abuse,Girl-Child,29
+Sri Lanka,2024,Cybercrime,Girl-Child,28
+Sri Lanka,2024,Human Trafficking,Woman,17
+Sri Lanka,2024,Child Marriage,Boy-Child,2
+Sri Lanka,2025,Domestic Violence,Woman,464
+Sri Lanka,2025,Sexual Harassment,Woman,73
+Sri Lanka,2025,Human Trafficking,Woman,15
+Sri Lanka,2019,Rape,Girl-Child,63
+Sri Lanka,2019,Child Marriage,Girl-Child,28
+Sri Lanka,2020,Domestic Violence,Woman,482
+Sri Lanka,2020,Child Sexual Abuse,Boy-Child,46
+Sri Lanka,2020,Child Marriage,Girl-Child,31
+Sri Lanka,2021,Rape,Girl-Child,66
+Sri Lanka,2021,Child Sexual Abuse,Boy-Child,48
+Sri Lanka,2021,Cybercrime,Woman,33
+Sri Lanka,2021,Attempt to Rape,Woman,15
+Sri Lanka,2022,Physical Abuse,Girl-Child,30
+Sri Lanka,2022,Sexual Harassment,Woman,78
+Sri Lanka,2023,Rape,Woman,128
+Sri Lanka,2023,Cybercrime,Woman,67
+Sri Lanka,2023,Attempt to Rape,Girl-Child,13
+Sri Lanka,2024,Rape,Woman,97
+Sri Lanka,2024,Physical Abuse,Boy-Child,46
+Sri Lanka,2024,Attempt to Rape,Girl-Child,14
+Sri Lanka,2025,Rape,Woman,104
+Sri Lanka,2025,Physical Abuse,Girl-Child,37
+Sri Lanka,2025,Sexual Harassment,Woman,95
+Sri Lanka,2019,Sexual Harassment,Woman,55
+Sri Lanka,2020,Sexual Harassment,Girl-Child,7
+Sri Lanka,2020,Cybercrime,Woman,21
+Sri Lanka,2020,Attempt to Rape,Woman,11
+Sri Lanka,2021,Domestic Violence,Girl-Child,33
+Sri Lanka,2021,Rape,Girl-Child,52
+Sri Lanka,2021,Child Sexual Abuse,Girl-Child,46
+Sri Lanka,2021,Sexual Harassment,Woman,43
+Sri Lanka,2022,Domestic Violence,Woman,250
+Sri Lanka,2022,Rape,Boy-Child,4
+Sri Lanka,2022,Child Sexual Abuse,Boy-Child,39
+Sri Lanka,2023,Domestic Violence,Woman,527
+Sri Lanka,2023,Child Sexual Abuse,Girl-Child,73
+Sri Lanka,2023,Sexual Harassment,Woman,59
+Sri Lanka,2023,Attempt to Rape,Woman,14
+Sri Lanka,2023,Human Trafficking,Girl-Child,5
+Sri Lanka,2023,Child Marriage,Girl-Child,32
+Sri Lanka,2024,Domestic Violence,Woman,333
+Sri Lanka,2024,Physical Abuse,Woman,78
+Sri Lanka,2024,Attempt to Rape,Woman,12
+Sri Lanka,2024,Human Trafficking,Woman,7
+Sri Lanka,2025,Domestic Violence,Woman,418
+Sri Lanka,2025,Rape,Girl-Child,78
+Sri Lanka,2025,Attempt to Rape,Girl-Child,9
+Sri Lanka,2025,Human Trafficking,Woman,10
+Sri Lanka,2019,Domestic Violence,Woman,278
+Sri Lanka,2019,Rape,Girl-Child,65
+Sri Lanka,2019,Physical Abuse,Boy-Child,25
+Sri Lanka,2019,Cybercrime,Girl-Child,4
+Sri Lanka,2019,Attempt to Rape,Woman,8
+Sri Lanka,2019,Human Trafficking,Man,1
+Sri Lanka,2019,Child Marriage,Girl-Child,25
+Sri Lanka,2020,Rape,Girl-Child,52
+Sri Lanka,2020,Sexual Harassment,Girl-Child,8
+Sri Lanka,2020,Human Trafficking,Woman,7
+Sri Lanka,2020,Child Marriage,Girl-Child,18
+Sri Lanka,2021,Child Sexual Abuse,Girl-Child,35
+Sri Lanka,2021,Cybercrime,Woman,20
+Sri Lanka,2021,Human Trafficking,Girl-Child,4
+Sri Lanka,2021,Child Marriage,Boy-Child,1
+Sri Lanka,2022,Domestic Violence,Woman,309
+Sri Lanka,2022,Cybercrime,Woman,40
+Sri Lanka,2022,Human Trafficking,Woman,6
+Sri Lanka,2022,Child Marriage,Woman,6
+Sri Lanka,2023,Domestic Violence,Man,27
+Sri Lanka,2023,Rape,Girl-Child,70
+Sri Lanka,2023,Sexual Harassment,Woman,47
+Sri Lanka,2024,Rape,Girl-Child,72
+Sri Lanka,2024,Physical Abuse,Woman,65
+Sri Lanka,2024,Child Marriage,Girl-Child,28
+Sri Lanka,2025,Physical Abuse,Woman,102
+Sri Lanka,2025,Attempt to Rape,Woman,11
+Sri Lanka,2025,Human Trafficking,Girl-Child,4
+Sri Lanka,2025,Child Marriage,Woman,5
+Sri Lanka,2019,Domestic Violence,Woman,220
+Sri Lanka,2019,Rape,Girl-Child,50
+Sri Lanka,2019,Physical Abuse,Girl-Child,13
+Sri Lanka,2019,Sexual Harassment,Woman,40
+Sri Lanka,2019,Cybercrime,Woman,9
+Sri Lanka,2019,Human Trafficking,Girl-Child,4
+Sri Lanka,2020,Rape,Girl-Child,60
+Sri Lanka,2020,Cybercrime,Boy-Child,1
+Sri Lanka,2021,Child Sexual Abuse,Woman,2
+Sri Lanka,2021,Attempt to Rape,Woman,8
+Sri Lanka,2021,Human Trafficking,Woman,5
+Sri Lanka,2022,Rape,Girl-Child,57
+Sri Lanka,2022,Sexual Harassment,Woman,62
+Sri Lanka,2022,Cybercrime,Woman,43
+Sri Lanka,2022,Attempt to Rape,Woman,11
+Sri Lanka,2023,Rape,Woman,121
+Sri Lanka,2023,Child Sexual Abuse,Boy-Child,37
+Sri Lanka,2023,Attempt to Rape,Woman,19
+Sri Lanka,2023,Human Trafficking,Girl-Child,4
+Sri Lanka,2024,Domestic Violence,Woman,354
+Sri Lanka,2024,Sexual Harassment,Woman,49
+Sri Lanka,2024,Human Trafficking,Woman,13
+Sri Lanka,2025,Child Sexual Abuse,Girl-Child,64
+Sri Lanka,2025,Sexual Harassment,Man,5
+Sri Lanka,2025,Cybercrime,Woman,82
+Sri Lanka,2019,Child Sexual Abuse,Boy-Child,22
+Sri Lanka,2019,Cybercrime,Boy-Child,1
+Sri Lanka,2019,Human Trafficking,Woman,6
+Sri Lanka,2020,Sexual Harassment,Woman,32
+Sri Lanka,2020,Attempt to Rape,Girl-Child,5
+Sri Lanka,2020,Human Trafficking,Boy-Child,1
+Sri Lanka,2021,Rape,Woman,61
+Sri Lanka,2022,Domestic Violence,Woman,314
+Sri Lanka,2022,Child Sexual Abuse,Girl-Child,29
+Sri Lanka,2022,Human Trafficking,Woman,6
+Sri Lanka,2023,Domestic Violence,Woman,253
+Sri Lanka,2023,Physical Abuse,Woman,48
+Sri Lanka,2023,Attempt to Rape,Woman,10
+Sri Lanka,2023,Child Marriage,Girl-Child,27
+Sri Lanka,2024,Domestic Violence,Man,18
+Sri Lanka,2024,Rape,Boy-Child,5
+Sri Lanka,2024,Physical Abuse,Girl-Child,14
+Sri Lanka,2024,Child Sexual Abuse,Boy-Child,33
+Sri Lanka,2024,Sexual Harassment,Woman,41
+Sri Lanka,2025,Domestic Violence,Woman,291
+Sri Lanka,2025,Rape,Girl-Child,58
+Sri Lanka,2025,Child Sexual Abuse,Girl-Child,40
+Sri Lanka,2025,Sexual Harassment,Woman,56
+Sri Lanka,2019,Domestic Violence,Woman,216
+Sri Lanka,2019,Physical Abuse,Woman,33
+Sri Lanka,2019,Child Sexual Abuse,Girl-Child,26
+Sri Lanka,2019,Sexual Harassment,Woman,32
+Sri Lanka,2019,Attempt to Rape,Woman,9
+Sri Lanka,2019,Child Marriage,Girl-Child,18
+Sri Lanka,2020,Domestic Violence,Woman,178
+Sri Lanka,2020,Sexual Harassment,Man,3
+Sri Lanka,2020,Attempt to Rape,Woman,10
+Sri Lanka,2020,Human Trafficking,Girl-Child,2
+Sri Lanka,2021,Domestic Violence,Woman,168
+Sri Lanka,2021,Rape,Girl-Child,33
+Sri Lanka,2021,Human Trafficking,Boy-Child,1
+Sri Lanka,2021,Child Marriage,Girl-Child,26
+Sri Lanka,2022,Attempt to Rape,Woman,9
+Sri Lanka,2023,Cybercrime,Girl-Child,7
+Sri Lanka,2024,Rape,Woman,53
+Sri Lanka,2024,Physical Abuse,Woman,56
+Sri Lanka,2024,Cybercrime,Girl-Child,15
+Sri Lanka,2024,Attempt to Rape,Girl-Child,8
+Sri Lanka,2024,Human Trafficking,Woman,8
+Sri Lanka,2025,Domestic Violence,Woman,287
+Sri Lanka,2025,Rape,Girl-Child,72
+Sri Lanka,2025,Attempt to Rape,Woman,10
+Sri Lanka,2025,Human Trafficking,Woman,6
+Sri Lanka,2025,Child Marriage,Girl-Child,34
+Sri Lanka,2019,Rape,Woman,37
+Sri Lanka,2019,Child Sexual Abuse,Girl-Child,38
+Sri Lanka,2020,Domestic Violence,Woman,173
+Sri Lanka,2020,Child Sexual Abuse,Girl-Child,31
+Sri Lanka,2020,Cybercrime,Girl-Child,5
+Sri Lanka,2021,Rape,Girl-Child,37
+Sri Lanka,2021,Attempt to Rape,Woman,11
+Sri Lanka,2021,Human Trafficking,Woman,5
+Sri Lanka,2022,Rape,Woman,47
+Sri Lanka,2022,Physical Abuse,Girl-Child,14
+Sri Lanka,2022,Child Sexual Abuse,Boy-Child,23
+Sri Lanka,2022,Sexual Harassment,Woman,31
+Sri Lanka,2022,Cybercrime,Woman,31
+Sri Lanka,2022,Attempt to Rape,Woman,10
+Sri Lanka,2022,Human Trafficking,Girl-Child,3
+Sri Lanka,2023,Rape,Woman,77
+Sri Lanka,2023,Child Sexual Abuse,Boy-Child,32
+Sri Lanka,2023,Sexual Harassment,Girl-Child,9
+Sri Lanka,2023,Attempt to Rape,Woman,11
+Sri Lanka,2023,Human Trafficking,Woman,9
+Sri Lanka,2024,Rape,Woman,55
+Sri Lanka,2024,Sexual Harassment,Woman,43
+Sri Lanka,2024,Human Trafficking,Girl-Child,3
+Sri Lanka,2025,Physical Abuse,Woman,71
+Sri Lanka,2025,Sexual Harassment,Woman,44
+Sri Lanka,2025,Attempt to Rape,Woman,11
+Sri Lanka,2025,Child Marriage,Woman,9
+Afghanistan,2019,Attempt to Rape,Boy-Child,1
+Afghanistan,2020,Domestic Violence,Woman,612
+Afghanistan,2020,Physical Abuse,Woman,155
+Afghanistan,2020,Sexual Harassment,Woman,18
+Afghanistan,2020,Cybercrime,Woman,6
+Afghanistan,2020,Human Trafficking,Woman,125
+Afghanistan,2021,Domestic Violence,Girl-Child,54
+Afghanistan,2021,Physical Abuse,Woman,186
+Afghanistan,2021,Sexual Harassment,Woman,13
+Afghanistan,2021,Attempt to Rape,Girl-Child,10
+Afghanistan,2021,Human Trafficking,Woman,63
+Afghanistan,2021,Child Marriage,Girl-Child,86
+Afghanistan,2022,Rape,Girl-Child,68
+Afghanistan,2022,Sexual Harassment,Woman,13
+Afghanistan,2022,Cybercrime,Boy-Child,1
+Afghanistan,2022,Human Trafficking,Girl-Child,43
+Afghanistan,2023,Rape,Woman,63
+Afghanistan,2023,Child Sexual Abuse,Girl-Child,32
+Afghanistan,2023,Sexual Harassment,Man,1
+Afghanistan,2023,Attempt to Rape,Girl-Child,6
+Afghanistan,2024,Child Sexual Abuse,Boy-Child,14
+Afghanistan,2024,Child Marriage,Woman,7
+Afghanistan,2025,Domestic Violence,Woman,240
+Afghanistan,2025,Child Sexual Abuse,Woman,1
+Afghanistan,2025,Sexual Harassment,Woman,5
+Afghanistan,2025,Cybercrime,Woman,8
+Afghanistan,2025,Attempt to Rape,Girl-Child,6
+Afghanistan,2025,Human Trafficking,Girl-Child,24
+Afghanistan,2019,Child Sexual Abuse,Girl-Child,19
+Afghanistan,2019,Cybercrime,Girl-Child,1
+Afghanistan,2020,Rape,Woman,36
+Afghanistan,2020,Physical Abuse,Man,21
+Afghanistan,2020,Sexual Harassment,Man,1
+Afghanistan,2020,Attempt to Rape,Woman,8
+Afghanistan,2020,Child Marriage,Girl-Child,65
+Afghanistan,2021,Child Sexual Abuse,Woman,1
+Afghanistan,2021,Attempt to Rape,Girl-Child,3
+Afghanistan,2022,Physical Abuse,Girl-Child,10
+Afghanistan,2022,Human Trafficking,Woman,27
+Afghanistan,2022,Child Marriage,Girl-Child,21
+Afghanistan,2023,Physical Abuse,Girl-Child,8
+Afghanistan,2023,Child Sexual Abuse,Girl-Child,7
+Afghanistan,2023,Attempt to Rape,Girl-Child,3
+Afghanistan,2023,Human Trafficking,Boy-Child,2
+Afghanistan,2023,Child Marriage,Girl-Child,22
+Afghanistan,2024,Domestic Violence,Girl-Child,9
+Afghanistan,2024,Rape,Girl-Child,18
+Afghanistan,2025,Rape,Girl-Child,19
+Afghanistan,2025,Child Sexual Abuse,Girl-Child,6
+Afghanistan,2025,Sexual Harassment,Woman,1
+Afghanistan,2019,Sexual Harassment,Girl-Child,1
+Afghanistan,2019,Attempt to Rape,Woman,6
+Afghanistan,2019,Child Marriage,Girl-Child,35
+Afghanistan,2020,Sexual Harassment,Woman,7
+Afghanistan,2020,Attempt to Rape,Woman,6
+Afghanistan,2020,Human Trafficking,Woman,28
+Afghanistan,2021,Sexual Harassment,Woman,5
+Afghanistan,2021,Attempt to Rape,Woman,6
+Afghanistan,2021,Child Marriage,Girl-Child,32
+Afghanistan,2022,Child Sexual Abuse,Boy-Child,7
+Afghanistan,2022,Sexual Harassment,Man,1
+Afghanistan,2022,Cybercrime,Boy-Child,1
+Afghanistan,2023,Sexual Harassment,Woman,2
+Afghanistan,2023,Cybercrime,Woman,2
+Afghanistan,2023,Attempt to Rape,Woman,3
+Afghanistan,2023,Human Trafficking,Woman,23
+Afghanistan,2024,Domestic Violence,Woman,113
+Afghanistan,2024,Child Marriage,Woman,4
+Afghanistan,2025,Rape,Girl-Child,13
+Afghanistan,2025,Physical Abuse,Woman,25
+Afghanistan,2025,Sexual Harassment,Woman,2
+Afghanistan,2019,Rape,Girl-Child,40
+Afghanistan,2019,Child Sexual Abuse,Girl-Child,19
+Afghanistan,2019,Cybercrime,Woman,1
+Afghanistan,2019,Child Marriage,Girl-Child,46
+Afghanistan,2020,Sexual Harassment,Boy-Child,1
+Afghanistan,2020,Human Trafficking,Woman,35
+Afghanistan,2021,Domestic Violence,Woman,197
+Afghanistan,2021,Child Sexual Abuse,Girl-Child,15
+Afghanistan,2021,Sexual Harassment,Girl-Child,1
+Afghanistan,2022,Domestic Violence,Woman,130
+Afghanistan,2022,Rape,Woman,25
+Afghanistan,2022,Physical Abuse,Woman,49
+Afghanistan,2022,Child Sexual Abuse,Boy-Child,7
+Afghanistan,2022,Cybercrime,Girl-Child,1
+Afghanistan,2022,Attempt to Rape,Girl-Child,3
+Afghanistan,2022,Child Marriage,Boy-Child,1
+Afghanistan,2023,Rape,Girl-Child,12
+Afghanistan,2023,Child Sexual Abuse,Boy-Child,4
+Afghanistan,2023,Attempt to Rape,Girl-Child,1
+Afghanistan,2023,Human Trafficking,Woman,19
+Afghanistan,2023,Child Marriage,Girl-Child,19
+Afghanistan,2024,Domestic Violence,Girl-Child,7
+Afghanistan,2024,Rape,Girl-Child,15
+Afghanistan,2024,Physical Abuse,Boy-Child,14
+Afghanistan,2024,Cybercrime,Woman,2
+Afghanistan,2024,Attempt to Rape,Girl-Child,2
+Afghanistan,2024,Human Trafficking,Woman,20
+Afghanistan,2024,Child Marriage,Girl-Child,13
+Afghanistan,2025,Domestic Violence,Woman,77
+Afghanistan,2025,Rape,Girl-Child,9
+Afghanistan,2025,Physical Abuse,Woman,33
+Afghanistan,2025,Cybercrime,Boy-Child,1
+Afghanistan,2025,Attempt to Rape,Girl-Child,2
+Afghanistan,2019,Physical Abuse,Woman,69
+Afghanistan,2019,Child Sexual Abuse,Girl-Child,15
+Afghanistan,2019,Sexual Harassment,Man,1
+Afghanistan,2019,Child Marriage,Woman,9
+Afghanistan,2020,Domestic Violence,Woman,137
+Afghanistan,2020,Physical Abuse,Girl-Child,13
+Afghanistan,2020,Child Sexual Abuse,Boy-Child,12
+Afghanistan,2021,Domestic Violence,Woman,126
+Afghanistan,2021,Rape,Woman,31
+Afghanistan,2021,Sexual Harassment,Woman,5
+Afghanistan,2021,Attempt to Rape,Girl-Child,2
+Afghanistan,2021,Human Trafficking,Woman,35
+Afghanistan,2022,Child Sexual Abuse,Boy-Child,6
+Afghanistan,2022,Sexual Harassment,Boy-Child,1
+Afghanistan,2022,Cybercrime,Woman,1
+Afghanistan,2022,Attempt to Rape,Woman,3
+Afghanistan,2022,Human Trafficking,Girl-Child,10
+Afghanistan,2022,Child Marriage,Girl-Child,21
+Afghanistan,2023,Physical Abuse,Boy-Child,9
+Afghanistan,2023,Human Trafficking,Girl-Child,10
+Afghanistan,2024,Domestic Violence,Woman,54
+Afghanistan,2024,Cybercrime,Girl-Child,1
+Afghanistan,2024,Child Marriage,Woman,4
+Afghanistan,2025,Child Sexual Abuse,Girl-Child,9
+Afghanistan,2019,Domestic Violence,Woman,137
+Afghanistan,2019,Rape,Woman,43
+Afghanistan,2019,Human Trafficking,Woman,31
+Afghanistan,2019,Child Marriage,Girl-Child,34
+Afghanistan,2020,Domestic Violence,Woman,147
+Afghanistan,2020,Rape,Girl-Child,24
+Afghanistan,2020,Physical Abuse,Woman,54
+Afghanistan,2020,Sexual Harassment,Boy-Child,1
+Afghanistan,2020,Attempt to Rape,Woman,4
+Afghanistan,2020,Human Trafficking,Woman,33
+Afghanistan,2020,Child Marriage,Girl-Child,29
+Afghanistan,2021,Human Trafficking,Woman,25
+Afghanistan,2022,Sexual Harassment,Woman,2
+Afghanistan,2022,Child Marriage,Girl-Child,22
+Afghanistan,2023,Domestic Violence,Woman,98
+Afghanistan,2023,Cybercrime,Woman,1
+Afghanistan,2023,Human Trafficking,Girl-Child,8
+Afghanistan,2024,Rape,Woman,12
+Afghanistan,2024,Child Sexual Abuse,Girl-Child,5
+Afghanistan,2024,Child Marriage,Girl-Child,12
+Afghanistan,2025,Child Sexual Abuse,Boy-Child,3
+Afghanistan,2019,Attempt to Rape,Woman,2
+Afghanistan,2019,Child Marriage,Woman,5
+Afghanistan,2020,Physical Abuse,Boy-Child,16
+Afghanistan,2020,Attempt to Rape,Woman,1
+Afghanistan,2021,Child Sexual Abuse,Woman,1
+Afghanistan,2021,Attempt to Rape,Girl-Child,1
+Afghanistan,2022,Domestic Violence,Woman,44
+Afghanistan,2022,Physical Abuse,Woman,14
+Afghanistan,2022,Sexual Harassment,Woman,1
+Afghanistan,2022,Human Trafficking,Woman,9
+Afghanistan,2023,Domestic Violence,Girl-Child,3
+Afghanistan,2023,Human Trafficking,Man,1
+Afghanistan,2024,Rape,Girl-Child,4
+Afghanistan,2024,Child Sexual Abuse,Boy-Child,2
+Afghanistan,2025,Domestic Violence,Boy-Child,1
+Afghanistan,2025,Child Sexual Abuse,Boy-Child,1
+Afghanistan,2025,Cybercrime,Girl-Child,1
+Afghanistan,2025,Attempt to Rape,Girl-Child,1
+Afghanistan,2025,Child Marriage,Boy-Child,1
+Maldives,2019,Domestic Violence,Woman,160
+Maldives,2019,Rape,Girl-Child,39
+Maldives,2019,Child Sexual Abuse,Girl-Child,24
+Maldives,2019,Cybercrime,Woman,22
+Maldives,2019,Child Marriage,Girl-Child,10
+Maldives,2020,Cybercrime,Girl-Child,7
+Maldives,2020,Attempt to Rape,Woman,5
+Maldives,2020,Human Trafficking,Girl-Child,1
+Maldives,2021,Domestic Violence,Woman,219
+Maldives,2021,Physical Abuse,Woman,38
+Maldives,2021,Sexual Harassment,Woman,27
+Maldives,2021,Attempt to Rape,Woman,6
+Maldives,2022,Domestic Violence,Woman,172
+Maldives,2022,Rape,Woman,37
+Maldives,2023,Rape,Woman,57
+Maldives,2023,Physical Abuse,Man,7
+Maldives,2023,Child Sexual Abuse,Boy-Child,20
+Maldives,2023,Sexual Harassment,Woman,39
+Maldives,2023,Attempt to Rape,Woman,5
+Maldives,2023,Human Trafficking,Woman,1
+Maldives,2024,Physical Abuse,Girl-Child,11
+Maldives,2024,Cybercrime,Boy-Child,11
+Maldives,2024,Human Trafficking,Girl-Child,1
+Maldives,2025,Domestic Violence,Woman,237
+Maldives,2025,Physical Abuse,Boy-Child,17
+Maldives,2025,Sexual Harassment,Girl-Child,8
+Maldives,2019,Rape,Woman,14
+Maldives,2019,Child Sexual Abuse,Boy-Child,3
+Maldives,2019,Human Trafficking,Woman,1
+Maldives,2019,Child Marriage,Boy-Child,1
+Maldives,2020,Domestic Violence,Woman,52
+Maldives,2020,Physical Abuse,Woman,8
+Maldives,2020,Child Sexual Abuse,Woman,1
+Maldives,2020,Cybercrime,Woman,6
+Maldives,2020,Attempt to Rape,Girl-Child,1
+Maldives,2021,Domestic Violence,Woman,41
+Maldives,2021,Rape,Woman,10
+Maldives,2021,Child Sexual Abuse,Girl-Child,5
+Maldives,2021,Sexual Harassment,Woman,10
+Maldives,2021,Cybercrime,Girl-Child,4
+Maldives,2022,Domestic Violence,Boy-Child,3
+Maldives,2022,Rape,Girl-Child,13
+Maldives,2022,Physical Abuse,Girl-Child,2
+Maldives,2022,Child Sexual Abuse,Girl-Child,7
+Maldives,2022,Sexual Harassment,Woman,13
+Maldives,2022,Cybercrime,Girl-Child,4
+Maldives,2022,Attempt to Rape,Girl-Child,2
+Maldives,2023,Physical Abuse,Woman,7
+Maldives,2023,Child Sexual Abuse,Boy-Child,3
+Maldives,2023,Sexual Harassment,Woman,12
+Maldives,2023,Human Trafficking,Boy-Child,1
+Maldives,2024,Physical Abuse,Woman,16
+Maldives,2024,Sexual Harassment,Woman,17
+Maldives,2024,Cybercrime,Woman,22
+Maldives,2024,Human Trafficking,Girl-Child,1
+Maldives,2024,Child Marriage,Girl-Child,4
+Maldives,2025,Rape,Girl-Child,15
+Maldives,2025,Cybercrime,Woman,38
+Maldives,2025,Human Trafficking,Boy-Child,1
+Maldives,2019,Child Sexual Abuse,Boy-Child,3
+Maldives,2019,Cybercrime,Woman,5
+Maldives,2019,Attempt to Rape,Woman,1
+Maldives,2019,Human Trafficking,Woman,1
+Maldives,2020,Rape,Girl-Child,9
+Maldives,2020,Sexual Harassment,Girl-Child,1
+Maldives,2020,Attempt to Rape,Girl-Child,1
+Maldives,2021,Child Sexual Abuse,Girl-Child,4
+Maldives,2021,Attempt to Rape,Girl-Child,1
+Maldives,2022,Sexual Harassment,Man,1
+Maldives,2022,Human Trafficking,Woman,1
+Maldives,2022,Child Marriage,Girl-Child,2
+Maldives,2023,Domestic Violence,Woman,54
+Maldives,2023,Rape,Woman,21
+Maldives,2023,Physical Abuse,Man,3
+Maldives,2023,Child Sexual Abuse,Woman,1
+Maldives,2023,Cybercrime,Woman,16
+Maldives,2023,Attempt to Rape,Girl-Child,1
+Maldives,2024,Domestic Violence,Woman,52
+Maldives,2024,Rape,Boy-Child,1
+Maldives,2024,Physical Abuse,Man,2
+Maldives,2024,Sexual Harassment,Man,1
+Maldives,2024,Attempt to Rape,Woman,1
+Maldives,2024,Child Marriage,Girl-Child,3
+Maldives,2025,Rape,Girl-Child,14
+Maldives,2025,Human Trafficking,Woman,1
+Maldives,2019,Physical Abuse,Woman,8
+Maldives,2019,Child Marriage,Woman,1
+Maldives,2020,Sexual Harassment,Woman,9
+Maldives,2020,Child Marriage,Girl-Child,1
+Maldives,2021,Physical Abuse,Boy-Child,4
+Maldives,2022,Domestic Violence,Woman,63
+Maldives,2022,Sexual Harassment,Woman,8
+Maldives,2022,Cybercrime,Boy-Child,1
+Maldives,2022,Human Trafficking,Woman,1
+Maldives,2023,Rape,Woman,14
+Maldives,2023,Child Sexual Abuse,Boy-Child,4
+Maldives,2023,Sexual Harassment,Woman,17
+Maldives,2023,Attempt to Rape,Woman,2
+Maldives,2024,Rape,Woman,13
+Maldives,2024,Child Sexual Abuse,Girl-Child,8
+Maldives,2024,Attempt to Rape,Woman,3
+Maldives,2024,Child Marriage,Girl-Child,4
+Maldives,2025,Sexual Harassment,Woman,9
+Maldives,2025,Attempt to Rape,Woman,1
+Maldives,2019,Sexual Harassment,Woman,11
+Maldives,2019,Attempt to Rape,Woman,1
+Maldives,2019,Human Trafficking,Woman,1
+Maldives,2020,Sexual Harassment,Woman,6
+Maldives,2020,Attempt to Rape,Woman,1
+Maldives,2020,Human Trafficking,Woman,1
+Maldives,2021,Domestic Violence,Girl-Child,3
+Maldives,2021,Rape,Woman,10
+Maldives,2021,Sexual Harassment,Man,1
+Maldives,2021,Cybercrime,Woman,6
+Maldives,2021,Human Trafficking,Boy-Child,1
+Maldives,2022,Sexual Harassment,Woman,10
+Maldives,2022,Human Trafficking,Woman,1
+Maldives,2023,Domestic Violence,Woman,48
+Maldives,2023,Physical Abuse,Woman,8
+Maldives,2023,Attempt to Rape,Woman,1
+Maldives,2023,Human Trafficking,Woman,1
+Maldives,2024,Domestic Violence,Man,3
+Maldives,2024,Rape,Woman,8
+Maldives,2024,Child Sexual Abuse,Girl-Child,3
+Maldives,2025,Rape,Woman,10
+Maldives,2025,Child Sexual Abuse,Girl-Child,8
+Maldives,2025,Sexual Harassment,Woman,12
+Maldives,2025,Cybercrime,Woman,27
+Maldives,2025,Attempt to Rape,Woman,1
+Maldives,2025,Human Trafficking,Woman,1
+Maldives,2025,Child Marriage,Man,1
+Maldives,2019,Child Sexual Abuse,Boy-Child,2
+Maldives,2019,Attempt to Rape,Woman,1
+Maldives,2020,Rape,Woman,6
+Maldives,2020,Attempt to Rape,Woman,1
+Maldives,2021,Rape,Woman,9
+Maldives,2021,Physical Abuse,Boy-Child,2
+Maldives,2021,Cybercrime,Girl-Child,1
+Maldives,2021,Human Trafficking,Woman,1
+Maldives,2021,Child Marriage,Girl-Child,2
+Maldives,2022,Child Sexual Abuse,Girl-Child,5
+Maldives,2022,Child Marriage,Girl-Child,1
+Maldives,2023,Domestic Violence,Boy-Child,2
+Maldives,2023,Rape,Girl-Child,10
+Maldives,2023,Physical Abuse,Woman,10
+Maldives,2023,Child Sexual Abuse,Girl-Child,7
+Maldives,2023,Sexual Harassment,Woman,12
+Maldives,2024,Domestic Violence,Woman,52
+Maldives,2024,Child Sexual Abuse,Boy-Child,5
+Maldives,2024,Cybercrime,Woman,16
+Maldives,2024,Attempt to Rape,Woman,1
+Maldives,2024,Human Trafficking,Woman,1
+Maldives,2024,Child Marriage,Girl-Child,2
+Maldives,2025,Rape,Woman,9
+Maldives,2025,Child Sexual Abuse,Girl-Child,6
+Maldives,2019,Domestic Violence,Woman,30
+Maldives,2019,Rape,Woman,10
+Maldives,2019,Child Sexual Abuse,Girl-Child,5
+Maldives,2019,Sexual Harassment,Woman,6
+Maldives,2019,Attempt to Rape,Woman,1
+Maldives,2020,Domestic Violence,Woman,31
+Maldives,2020,Physical Abuse,Man,1
+Maldives,2020,Child Sexual Abuse,Girl-Child,3
+Maldives,2020,Sexual Harassment,Girl-Child,1
+Maldives,2020,Attempt to Rape,Woman,1
+Maldives,2020,Human Trafficking,Woman,1
+Maldives,2021,Domestic Violence,Man,3
+Maldives,2021,Physical Abuse,Woman,7
+Maldives,2021,Sexual Harassment,Woman,10
+Maldives,2021,Attempt to Rape,Woman,1
+Maldives,2022,Rape,Girl-Child,7
+Maldives,2022,Physical Abuse,Woman,8
+Maldives,2022,Child Sexual Abuse,Girl-Child,3
+Maldives,2022,Cybercrime,Woman,10
+Maldives,2022,Attempt to Rape,Girl-Child,1
+Maldives,2023,Physical Abuse,Woman,9
+Maldives,2023,Sexual Harassment,Woman,12
+Maldives,2023,Attempt to Rape,Girl-Child,1
+Maldives,2023,Child Marriage,Girl-Child,2
+Maldives,2024,Domestic Violence,Woman,59
+Maldives,2024,Physical Abuse,Woman,7
+Maldives,2024,Child Marriage,Woman,1
+Maldives,2025,Rape,Girl-Child,8
+Maldives,2025,Physical Abuse,Woman,12
+Maldives,2025,Sexual Harassment,Woman,12
+Maldives,2025,Attempt to Rape,Girl-Child,1
+Maldives,2025,Child Marriage,Girl-Child,3
+Maldives,2019,Rape,Girl-Child,3
+Maldives,2019,Cybercrime,Boy-Child,1
+Maldives,2019,Attempt to Rape,Girl-Child,1
+Maldives,2020,Rape,Girl-Child,4
+Maldives,2020,Attempt to Rape,Woman,1
+Maldives,2020,Human Trafficking,Girl-Child,1
+Maldives,2020,Child Marriage,Girl-Child,1
+Maldives,2021,Physical Abuse,Girl-Child,2
+Maldives,2021,Attempt to Rape,Woman,1
+Maldives,2021,Human Trafficking,Boy-Child,1
+Maldives,2021,Child Marriage,Girl-Child,1
+Maldives,2022,Human Trafficking,Man,1
+Maldives,2023,Physical Abuse,Woman,4
+Maldives,2023,Child Sexual Abuse,Boy-Child,3
+Maldives,2023,Sexual Harassment,Girl-Child,1
+Maldives,2023,Attempt to Rape,Woman,1
+Maldives,2024,Physical Abuse,Woman,5
+Maldives,2025,Sexual Harassment,Woman,7
+Maldives,2025,Cybercrime,Girl-Child,4
+Bhutan,2019,Domestic Violence,Woman,102
+Bhutan,2019,Rape,Woman,10
+Bhutan,2019,Child Sexual Abuse,Girl-Child,13
+Bhutan,2019,Sexual Harassment,Woman,12
+Bhutan,2019,Cybercrime,Woman,1
+Bhutan,2019,Human Trafficking,Woman,1
+Bhutan,2019,Child Marriage,Girl-Child,6
+Bhutan,2020,Domestic Violence,Woman,97
+Bhutan,2020,Physical Abuse,Man,1
+Bhutan,2020,Human Trafficking,Woman,1
+Bhutan,2020,Child Marriage,Girl-Child,5
+Bhutan,2021,Domestic Violence,Girl-Child,12
+Bhutan,2021,Attempt to Rape,Girl-Child,2
+Bhutan,2021,Human Trafficking,Woman,2
+Bhutan,2022,Cybercrime,Woman,4
+Bhutan,2022,Human Trafficking,Boy-Child,1
+Bhutan,2022,Child Marriage,Man,1
+Bhutan,2023,Domestic Violence,Woman,156
+Bhutan,2023,Rape,Girl-Child,15
+Bhutan,2024,Cybercrime,Woman,10
+Bhutan,2024,Attempt to Rape,Girl-Child,2
+Bhutan,2025,Domestic Violence,Woman,154
+Bhutan,2025,Cybercrime,Boy-Child,1
+Bhutan,2025,Child Marriage,Woman,2
+Bhutan,2019,Sexual Harassment,Woman,6
+Bhutan,2019,Cybercrime,Woman,1
+Bhutan,2020,Attempt to Rape,Woman,1
+Bhutan,2020,Human Trafficking,Woman,1
+Bhutan,2021,Rape,Woman,10
+Bhutan,2021,Physical Abuse,Woman,14
+Bhutan,2021,Sexual Harassment,Woman,5
+Bhutan,2021,Human Trafficking,Woman,1
+Bhutan,2021,Child Marriage,Girl-Child,5
+Bhutan,2022,Domestic Violence,Woman,69
+Bhutan,2022,Sexual Harassment,Woman,8
+Bhutan,2022,Cybercrime,Girl-Child,1
+Bhutan,2022,Human Trafficking,Woman,1
+Bhutan,2023,Cybercrime,Woman,3
+Bhutan,2023,Human Trafficking,Girl-Child,1
+Bhutan,2024,Domestic Violence,Man,6
+Bhutan,2024,Sexual Harassment,Woman,7
+Bhutan,2024,Attempt to Rape,Woman,3
+Bhutan,2025,Domestic Violence,Woman,115
+Bhutan,2025,Physical Abuse,Girl-Child,4
+Bhutan,2025,Sexual Harassment,Woman,8
+Bhutan,2025,Cybercrime,Man,1
+Bhutan,2025,Attempt to Rape,Girl-Child,2
+Bhutan,2025,Child Marriage,Woman,1
+Bhutan,2019,Domestic Violence,Woman,55
+Bhutan,2019,Rape,Girl-Child,5
+Bhutan,2019,Child Sexual Abuse,Boy-Child,3
+Bhutan,2020,Rape,Woman,6
+Bhutan,2020,Physical Abuse,Boy-Child,2
+Bhutan,2020,Child Sexual Abuse,Boy-Child,3
+Bhutan,2020,Sexual Harassment,Woman,6
+Bhutan,2020,Cybercrime,Woman,1
+Bhutan,2020,Human Trafficking,Woman,1
+Bhutan,2020,Child Marriage,Girl-Child,2
+Bhutan,2021,Child Sexual Abuse,Woman,1
+Bhutan,2021,Sexual Harassment,Man,1
+Bhutan,2021,Attempt to Rape,Girl-Child,1
+Bhutan,2021,Child Marriage,Girl-Child,4
+Bhutan,2022,Domestic Violence,Woman,40
+Bhutan,2022,Rape,Woman,10
+Bhutan,2022,Child Marriage,Girl-Child,4
+Bhutan,2023,Rape,Man,1
+Bhutan,2023,Physical Abuse,Boy-Child,4
+Bhutan,2023,Cybercrime,Woman,2
+Bhutan,2023,Attempt to Rape,Woman,2
+Bhutan,2023,Child Marriage,Girl-Child,5
+Bhutan,2024,Domestic Violence,Woman,49
+Bhutan,2024,Rape,Girl-Child,8
+Bhutan,2024,Sexual Harassment,Boy-Child,1
+Bhutan,2024,Cybercrime,Boy-Child,1
+Bhutan,2024,Human Trafficking,Man,1
+Bhutan,2025,Domestic Violence,Woman,69
+Bhutan,2025,Physical Abuse,Woman,18
+Bhutan,2025,Sexual Harassment,Girl-Child,1
+Bhutan,2025,Attempt to Rape,Woman,2
+Bhutan,2025,Human Trafficking,Woman,1
+Bhutan,2025,Child Marriage,Girl-Child,7
+Bhutan,2019,Domestic Violence,Man,1
+Bhutan,2019,Child Sexual Abuse,Woman,1
+Bhutan,2019,Attempt to Rape,Woman,1
+Bhutan,2019,Child Marriage,Girl-Child,1
+Bhutan,2020,Domestic Violence,Woman,37
+Bhutan,2020,Rape,Woman,7
+Bhutan,2020,Child Sexual Abuse,Woman,1
+Bhutan,2020,Attempt to Rape,Girl-Child,1
+Bhutan,2021,Domestic Violence,Girl-Child,3
+Bhutan,2021,Rape,Girl-Child,5
+Bhutan,2021,Physical Abuse,Girl-Child,3
+Bhutan,2021,Cybercrime,Woman,1
+Bhutan,2021,Child Marriage,Woman,1
+Bhutan,2022,Domestic Violence,Girl-Child,3
+Bhutan,2022,Sexual Harassment,Woman,8
+Bhutan,2022,Cybercrime,Woman,1
+Bhutan,2022,Attempt to Rape,Girl-Child,1
+Bhutan,2022,Human Trafficking,Woman,1
+Bhutan,2022,Child Marriage,Girl-Child,3
+Bhutan,2023,Child Sexual Abuse,Girl-Child,8
+Bhutan,2023,Sexual Harassment,Woman,5
+Bhutan,2023,Human Trafficking,Girl-Child,1
+Bhutan,2024,Domestic Violence,Woman,61
+Bhutan,2024,Attempt to Rape,Woman,1
+Bhutan,2024,Child Marriage,Girl-Child,4
+Bhutan,2025,Domestic Violence,Woman,62
+Bhutan,2025,Rape,Girl-Child,10
+Bhutan,2025,Physical Abuse,Man,2
+Bhutan,2025,Attempt to Rape,Woman,2
+Bhutan,2019,Physical Abuse,Woman,7
+Bhutan,2019,Human Trafficking,Girl-Child,1
+Bhutan,2020,Domestic Violence,Woman,21
+Bhutan,2020,Physical Abuse,Woman,8
+Bhutan,2020,Sexual Harassment,Woman,4
+Bhutan,2021,Child Sexual Abuse,Girl-Child,4
+Bhutan,2022,Domestic Violence,Woman,63
+Bhutan,2022,Cybercrime,Woman,1
+Bhutan,2022,Human Trafficking,Girl-Child,1
+Bhutan,2022,Child Marriage,Girl-Child,2
+Bhutan,2023,Attempt to Rape,Woman,1
+Bhutan,2023,Child Marriage,Girl-Child,3
+Bhutan,2024,Domestic Violence,Girl-Child,6
+Bhutan,2024,Child Sexual Abuse,Girl-Child,8
+Bhutan,2024,Cybercrime,Girl-Child,1
+Bhutan,2024,Human Trafficking,Woman,1
+Bhutan,2025,Rape,Woman,11
+Bhutan,2025,Sexual Harassment,Woman,7
+Bhutan,2025,Cybercrime,Woman,4
+Bhutan,2019,Domestic Violence,Woman,39
+Bhutan,2019,Physical Abuse,Boy-Child,2
+Bhutan,2019,Child Sexual Abuse,Woman,1
+Bhutan,2020,Domestic Violence,Woman,24
+Bhutan,2020,Child Sexual Abuse,Boy-Child,1
+Bhutan,2020,Sexual Harassment,Boy-Child,1
+Bhutan,2021,Rape,Woman,5
+Bhutan,2021,Child Sexual Abuse,Boy-Child,2
+Bhutan,2022,Domestic Violence,Woman,25
+Bhutan,2022,Rape,Girl-Child,3
+Bhutan,2022,Physical Abuse,Woman,10
+Bhutan,2022,Child Sexual Abuse,Girl-Child,4
+Bhutan,2022,Attempt to Rape,Girl-Child,1
+Bhutan,2022,Child Marriage,Girl-Child,2
+Bhutan,2023,Attempt to Rape,Woman,1
+Bhutan,2023,Human Trafficking,Woman,1
+Bhutan,2024,Rape,Woman,9
+Bhutan,2024,Physical Abuse,Boy-Child,6
+Bhutan,2024,Child Sexual Abuse,Girl-Child,8
+Bhutan,2024,Sexual Harassment,Girl-Child,1
+Bhutan,2024,Human Trafficking,Woman,1
+Bhutan,2025,Physical Abuse,Woman,10
+Bhutan,2025,Child Sexual Abuse,Boy-Child,5
+Bhutan,2025,Sexual Harassment,Woman,5
+Bhutan,2025,Cybercrime,Woman,2
+Bhutan,2019,Domestic Violence,Woman,33
+Bhutan,2019,Child Sexual Abuse,Boy-Child,2
+Bhutan,2020,Rape,Girl-Child,4
+Bhutan,2020,Attempt to Rape,Woman,1
+Bhutan,2020,Human Trafficking,Woman,1
+Bhutan,2021,Rape,Woman,5
+Bhutan,2021,Cybercrime,Woman,1
+Bhutan,2021,Child Marriage,Girl-Child,1
+Bhutan,2022,Domestic Violence,Woman,28
+Bhutan,2022,Rape,Woman,6
+Bhutan,2022,Cybercrime,Man,1
+Bhutan,2022,Child Marriage,Girl-Child,2
+Bhutan,2023,Domestic Violence,Woman,28
+Bhutan,2023,Human Trafficking,Woman,1
+Bhutan,2023,Child Marriage,Girl-Child,2
+Bhutan,2024,Child Marriage,Girl-Child,2
+Bhutan,2025,Domestic Violence,Woman,51
+Bhutan,2025,Physical Abuse,Boy-Child,4
+Bhutan,2025,Human Trafficking,Girl-Child,1
+Bhutan,2019,Domestic Violence,Woman,12
+Bhutan,2019,Sexual Harassment,Woman,2
+Bhutan,2019,Cybercrime,Woman,1
+Bhutan,2019,Attempt to Rape,Man,1
+Bhutan,2020,Domestic Violence,Woman,13
+Bhutan,2020,Child Sexual Abuse,Girl-Child,2
+Bhutan,2020,Sexual Harassment,Girl-Child,1
+Bhutan,2020,Cybercrime,Woman,1
+Bhutan,2020,Human Trafficking,Girl-Child,1
+Bhutan,2021,Rape,Woman,3
+Bhutan,2021,Physical Abuse,Woman,4
+Bhutan,2021,Cybercrime,Girl-Child,1
+Bhutan,2022,Rape,Girl-Child,2
+Bhutan,2022,Child Sexual Abuse,Boy-Child,2
+Bhutan,2022,Sexual Harassment,Woman,2
+Bhutan,2022,Cybercrime,Woman,1
+Bhutan,2022,Attempt to Rape,Girl-Child,1
+Bhutan,2023,Domestic Violence,Woman,26
+Bhutan,2023,Rape,Girl-Child,4
+Bhutan,2023,Physical Abuse,Boy-Child,2
+Bhutan,2023,Child Marriage,Girl-Child,1
+Bhutan,2024,Rape,Woman,4
+Bhutan,2024,Child Sexual Abuse,Boy-Child,2
+Bhutan,2025,Domestic Violence,Woman,38
+Bhutan,2025,Physical Abuse,Woman,5
+Bhutan,2025,Cybercrime,Girl-Child,1
+Bhutan,2025,Attempt to Rape,Woman,1
